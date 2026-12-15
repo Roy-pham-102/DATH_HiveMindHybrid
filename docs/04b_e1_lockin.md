@@ -1,7 +1,8 @@
 # Bước 4b — E1: lock-in của thuần CL theo α và nhiễu (H1)
 
 Cấu hình: `configs/experiments/e1_lockin.yaml` (12 ô, β=0, 200 run × 200 agent,
-seed 0, T=⌈150/α⌉). Code ở commit ghi trong `meta.json` (`git_dirty=false`).
+seed 0, T=⌈150/α⌉). Code mô phỏng ở commit `8669b4e`. `meta.json` ghi `git_dirty=true` chỉ vì
+`scripts/analyze_e1.py` (chưa commit lúc đó, không ảnh hưởng mô phỏng) được tạo trong khi chạy.
 Phân tích: `scripts/analyze_e1.py` → `results/e1_lockin/analysis.{md,json}`.
 
 ## Kết quả (F_lock, CI 95% bootstrap theo run)
