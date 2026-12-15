@@ -36,20 +36,29 @@ _SUMMARY_COLUMNS = [
 ]
 
 
+def _git_state() -> tuple[str, bool | None]:
+    """Return ``(HEAD sha, dirty)``; outputs (results/, runs/) are ignored."""
+    cwd = Path(__file__).parent
+
+    def git(*args: str) -> str:
+        return subprocess.run(
+            ["git", *args], capture_output=True, text=True, check=True, cwd=cwd
+        ).stdout.strip()
+
+    try:
+        sha = git("rev-parse", "HEAD")
+        changes = git("status", "--porcelain", "--", ":!results", ":!runs")
+    except (OSError, subprocess.CalledProcessError):
+        return "unknown", None
+    return sha, bool(changes)
+
+
 def collect_meta(device: str, wall_seconds: float) -> dict:
     """Reproducibility metadata: code version, libraries, hardware, time."""
-    try:
-        sha = subprocess.run(
-            ["git", "rev-parse", "HEAD"],
-            capture_output=True,
-            text=True,
-            check=True,
-            cwd=Path(__file__).parent,
-        ).stdout.strip()
-    except (OSError, subprocess.CalledProcessError):
-        sha = "unknown"
+    sha, dirty = _git_state()
     return {
         "git_sha": sha,
+        "git_dirty": dirty,
         "python": platform.python_version(),
         "torch": torch.__version__,
         "numpy": np.__version__,
