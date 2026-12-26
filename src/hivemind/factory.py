@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import hivemind  # noqa: F401  (registers the built-in components)
+from hivemind.batch_population import BatchPopulation
 from hivemind.config import Config
 from hivemind.coupling.base import COUPLINGS, PARTNER_SAMPLERS, SCHEDULES
 from hivemind.envs.base import ENVS, Bandit
@@ -22,8 +23,18 @@ def build_env(config: Config) -> Bandit:
     )
 
 
-def build_population(config: Config) -> Population:
+def build_population(config: Config) -> Population | BatchPopulation:
     """Create a ready-to-step population (all rules resolved by name)."""
+    if config.population.kind == "batch":
+        return BatchPopulation(
+            runs=config.population.runs,
+            size=config.population.size,
+            env=build_env(config),
+            alpha=config.rl.alpha,
+            batch=config.population.batch,
+            streams=RandomStreams(config.seed, config.device),
+            device=config.device,
+        )
     coupling = config.coupling
     return Population(
         runs=config.population.runs,

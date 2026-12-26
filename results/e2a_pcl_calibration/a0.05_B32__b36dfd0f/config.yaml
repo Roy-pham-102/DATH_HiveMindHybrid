@@ -1,0 +1,27 @@
+env:
+  name: linear
+  preset: evenly spaced
+  n_action: 10
+  gap: 0.1
+population:
+  runs: 200
+  size: 20
+  kind: batch
+  batch: 32
+rl:
+  name: cl
+  alpha: 0.05
+  params: {}
+coupling:
+  name: none
+  beta: 0.0
+  partners: complete
+  schedule: constant
+  params: {}
+train:
+  steps: null
+  horizon_c: 150
+  log_every: 200
+seed: 0
+theta: 0.98
+device: cpu

@@ -8,6 +8,8 @@ import math
 from dataclasses import asdict, dataclass, field, fields
 from typing import Any, Mapping
 
+POPULATION_KINDS = ("coupled", "batch")
+
 
 def _build(cls: type, data: Mapping[str, Any], where: str) -> Any:
     """Instantiate dataclass ``cls`` from ``data``, rejecting unknown keys."""
@@ -30,10 +32,18 @@ class EnvConfig:
 
 @dataclass(frozen=True)
 class PopulationConfig:
-    """``runs`` independent populations of ``size`` agents each."""
+    """``runs`` independent populations of ``size`` agents each.
+
+    ``kind`` selects the dynamics: ``coupled`` is the baseline population with
+    imitation; ``batch`` is the P-CL calibration reference of E2, where each
+    agent updates with the mean of ``batch`` independent samples per step and
+    agents never interact.
+    """
 
     runs: int = 200
     size: int = 200
+    kind: str = "coupled"
+    batch: int = 1
 
 
 @dataclass(frozen=True)
@@ -118,6 +128,19 @@ class Config:
             raise ValueError(
                 "alpha + beta must be <= 1 to keep policies on the simplex"
             )
+        if self.population.kind not in POPULATION_KINDS:
+            raise ValueError(
+                f"population.kind must be one of {sorted(POPULATION_KINDS)}"
+            )
+        if self.population.batch < 1:
+            raise ValueError("population.batch must be >= 1")
+        if self.population.kind == "coupled" and self.population.batch != 1:
+            raise ValueError("population.batch > 1 needs population.kind: batch")
+        if self.population.kind == "batch":
+            if self.coupling.beta != 0.0:
+                raise ValueError("population.kind: batch has no coupling (beta=0)")
+            if self.rl.name != "cl":
+                raise ValueError("population.kind: batch is defined for rl 'cl'")
         if not 0.5 < self.theta < 1.0:
             raise ValueError("theta must be in (0.5, 1)")
         if (self.train.steps is None) == (self.train.horizon_c is None):
@@ -137,5 +160,9 @@ class Config:
         payload.pop("device")
         payload["train"].pop("log_every")
         payload["train"] = {"steps": self.resolved_steps()}
+        if self.population.kind == "coupled":
+            # Fields added for E2; omitted so earlier configs keep their hash.
+            payload["population"].pop("kind")
+            payload["population"].pop("batch")
         text = json.dumps(payload, sort_keys=True, default=str)
         return hashlib.sha1(text.encode()).hexdigest()
