@@ -54,6 +54,15 @@ class CouplingConfig:
     partners: str = "complete"
     schedule: str = "constant"
     params: dict = field(default_factory=dict)
+    schedule_params: dict = field(default_factory=dict)
+
+
+@dataclass(frozen=True)
+class ConstraintConfig:
+    """Optional projection applied to every policy after each step (Hu2)."""
+
+    name: str = "none"
+    params: dict = field(default_factory=dict)
 
 
 @dataclass(frozen=True)
@@ -74,6 +83,7 @@ class Config:
     rl: RLConfig = field(default_factory=RLConfig)
     coupling: CouplingConfig = field(default_factory=CouplingConfig)
     train: TrainConfig = field(default_factory=TrainConfig)
+    constraint: ConstraintConfig = field(default_factory=ConstraintConfig)
     seed: int = 0
     theta: float = 0.98
     device: str = "cpu"
@@ -87,6 +97,7 @@ class Config:
             "rl": RLConfig,
             "coupling": CouplingConfig,
             "train": TrainConfig,
+            "constraint": ConstraintConfig,
         }
         known = set(parts) | {"seed", "theta", "device"}
         unknown = set(data) - known
@@ -136,6 +147,11 @@ class Config:
         payload = self.to_dict()
         payload.pop("device")
         payload["train"].pop("log_every")
+        # Fields added after E0-E3 are dropped when unset so old hashes persist.
+        if not payload["coupling"]["schedule_params"]:
+            payload["coupling"].pop("schedule_params")
+        if payload["constraint"] == asdict(ConstraintConfig()):
+            payload.pop("constraint")
         payload["train"] = {"steps": self.resolved_steps()}
         text = json.dumps(payload, sort_keys=True, default=str)
         return hashlib.sha1(text.encode()).hexdigest()

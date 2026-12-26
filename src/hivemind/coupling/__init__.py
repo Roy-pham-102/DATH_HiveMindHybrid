@@ -11,6 +11,8 @@ from hivemind.coupling.base import (
 from hivemind.coupling.rules import (
     CompletePartners,
     ConstantSchedule,
+    ExpDecaySchedule,
+    FermiEMACoupling,
     NoCoupling,
     SuccessCoupling,
 )
@@ -24,6 +26,8 @@ __all__ = [
     "Schedule",
     "CompletePartners",
     "ConstantSchedule",
+    "ExpDecaySchedule",
+    "FermiEMACoupling",
     "NoCoupling",
     "SuccessCoupling",
 ]

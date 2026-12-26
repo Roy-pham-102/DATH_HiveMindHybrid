@@ -33,5 +33,13 @@ class RLRule(ABC):
 
         """
 
+    def max_step(self, alpha: float) -> float:
+        """Return an upper bound on the interpolation weight per step.
+
+        The policy moves by at most this fraction towards a vertex; the
+        population requires ``max_step + beta_max <= 1`` (simplex validity).
+        """
+        return alpha
+
 
 RL_RULES: Registry[RLRule] = Registry("rl rule")

@@ -120,6 +120,8 @@ def run_config(config: Config, logger: ExperimentLogger | None = None) -> RunRes
             "size": config.population.size,
             "rl": config.rl.name,
             "coupling": config.coupling.name,
+            "schedule": config.coupling.schedule,
+            "constraint": config.constraint.name,
             "preset": config.env.preset,
         },
         {

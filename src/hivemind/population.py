@@ -7,12 +7,14 @@ call to :meth:`Population.step` performs, for every agent simultaneously,
           + beta_t * 1[u_i < p_copy] * (pi_partner - pi_i)
 
 Both changes use the policies from *before* the step, as in the baseline.
+An optional :class:`Constraint` (e.g. a probability floor) is applied last.
 """
 
 from __future__ import annotations
 
 import torch
 
+from hivemind.constraints import Constraint, NoConstraint
 from hivemind.coupling.base import CouplingRule, PartnerSampler, Schedule
 from hivemind.envs.base import Bandit
 from hivemind.learners.base import RLRule
@@ -34,10 +36,12 @@ class Population:
         partners: PartnerSampler,
         streams: RandomStreams,
         device: str | torch.device = "cpu",
+        constraint: Constraint | None = None,
     ) -> None:
         """Start every agent from the uniform policy."""
-        if alpha + beta.maximum() > 1.0 + 1e-12:
+        if rl_rule.max_step(alpha) + beta.maximum() > 1.0 + 1e-12:
             raise ValueError("alpha + beta must be <= 1")
+        self.constraint = constraint or NoConstraint()
         self.runs, self.size = runs, size
         self.env, self.rl_rule, self.alpha = env, rl_rule, alpha
         self.coupling, self.beta, self.partners = coupling, beta, partners
@@ -79,6 +83,8 @@ class Population:
             * (partner_policies - self.policies)
         )
 
-        self.policies = self.policies + rl_change + coupling_change
+        self.policies = self.constraint.apply(
+            self.policies + rl_change + coupling_change
+        )
         self.coupling.observe(rewards)
         return rewards
