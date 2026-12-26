@@ -1,0 +1,3418 @@
+{
+  "h4": {
+    "baseline": {
+      "rows": [
+        {
+          "idea": "ac1",
+          "comparator": "baseline",
+          "preset": "near zero",
+          "alpha": 0.05,
+          "beta": 0.05,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.25816751987715036,
+            "se": 0.0031504420293693965,
+            "ci_low": -0.2644716540366263,
+            "ci_high": -0.25178147710269544,
+            "rel_change": -0.22753418211141185,
+            "rel_ci": [
+              -0.2323885927559748,
+              -0.22258539760002938
+            ],
+            "t90_idea": 1071.42,
+            "t90_other": 1387.965,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9920500054955482,
+            "f_ok_other": 0.9327500000596046,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs baseline (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "baseline",
+          "preset": "near zero",
+          "alpha": 0.05,
+          "beta": 0.2,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.5617185355301781,
+            "se": 0.00446811178707456,
+            "ci_low": -0.5705700763680475,
+            "ci_high": -0.553381394707026,
+            "rel_change": -0.42977173621130516,
+            "rel_ci": [
+              -0.43479686211182855,
+              -0.42499778999604054
+            ],
+            "t90_idea": 782.29,
+            "t90_other": 1373.585,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9997750002145768,
+            "f_ok_other": 0.969100006222725,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs baseline (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "baseline",
+          "preset": "near zero",
+          "alpha": 0.1,
+          "beta": 0.05,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.3214057664842464,
+            "se": 0.004410294142303906,
+            "ci_low": -0.32969704595494875,
+            "ci_high": -0.3130066886094958,
+            "rel_change": -0.2748710417409024,
+            "rel_ci": [
+              -0.2808584327197906,
+              -0.26875497845986995
+            ],
+            "t90_idea": 513.54,
+            "t90_other": 709.245,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9875000059604645,
+            "f_ok_other": 0.908699999153614,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs baseline (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "baseline",
+          "preset": "near zero",
+          "alpha": 0.1,
+          "beta": 0.2,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.5817628538548033,
+            "se": 0.005400583799809888,
+            "ci_low": -0.5920470109785356,
+            "ci_high": -0.5712529238179768,
+            "rel_change": -0.44108778295427054,
+            "rel_ci": [
+              -0.4468062687090515,
+              -0.4351826778915754
+            ],
+            "t90_idea": 380.22,
+            "t90_other": 681.76,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9995750004053116,
+            "f_ok_other": 0.9504750010371208,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs baseline (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "baseline",
+          "preset": "evenly spaced",
+          "alpha": 0.05,
+          "beta": 0.05,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.475252940345409,
+            "se": 0.006614896768822436,
+            "ci_low": -0.48859245068673696,
+            "ci_high": -0.46276021597136896,
+            "rel_change": -0.37827222346390854,
+            "rel_ci": [
+              -0.3865106968041355,
+              -0.3704564310954782
+            ],
+            "t90_idea": 855.82,
+            "t90_other": 1379.685,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9958250012993812,
+            "f_ok_other": 0.9224499987065792,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs baseline (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "baseline",
+          "preset": "evenly spaced",
+          "alpha": 0.05,
+          "beta": 0.2,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.8749058904290524,
+            "se": 0.007497771212511597,
+            "ci_low": -0.8906126298169222,
+            "ci_high": -0.8608739630002643,
+            "rel_change": -0.583098747769625,
+            "rel_ci": [
+              -0.5895957501593239,
+              -0.5772075841243857
+            ],
+            "t90_idea": 568.125,
+            "t90_other": 1366.61,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9999250000715256,
+            "f_ok_other": 0.9522750045359135,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs baseline (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "baseline",
+          "preset": "evenly spaced",
+          "alpha": 0.1,
+          "beta": 0.05,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.5800850400044257,
+            "se": 0.008439697922292431,
+            "ci_low": -0.5965939133131872,
+            "ci_high": -0.563771873157088,
+            "rel_change": -0.4401492451696889,
+            "rel_ci": [
+              -0.44931587678226725,
+              -0.4309414060867237
+            ],
+            "t90_idea": 402.055,
+            "t90_other": 721.15,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9985750004649162,
+            "f_ok_other": 0.9218250024318695,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs baseline (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "baseline",
+          "preset": "evenly spaced",
+          "alpha": 0.1,
+          "beta": 0.2,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.9311651084682961,
+            "se": 0.010836221994017846,
+            "ci_low": -0.9526895198476759,
+            "ci_high": -0.9101714577476262,
+            "rel_change": -0.605905719802585,
+            "rel_ci": [
+              -0.614297726708249,
+              -0.5975447859468648
+            ],
+            "t90_idea": 266.85,
+            "t90_other": 681.815,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 1.0,
+            "f_ok_other": 0.9455500015616417,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs baseline (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "baseline",
+          "preset": "near one",
+          "alpha": 0.05,
+          "beta": 0.05,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.6167817177824116,
+            "se": 0.00911152476814653,
+            "ci_low": -0.6345669663203096,
+            "ci_high": -0.60019403909888,
+            "rel_change": -0.46032151655998477,
+            "rel_ci": [
+              -0.46983498207448826,
+              -0.4512948444902637
+            ],
+            "t90_idea": 743.075,
+            "t90_other": 1382.6,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9989250007271767,
+            "f_ok_other": 0.9220500036329031,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs baseline (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "baseline",
+          "preset": "near one",
+          "alpha": 0.05,
+          "beta": 0.2,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -1.0552135401810587,
+            "se": 0.01014371451431117,
+            "ci_low": -1.0757861734466223,
+            "ci_high": -1.036093151385563,
+            "rel_change": -0.6518819178296533,
+            "rel_ci": [
+              -0.6589704584865224,
+              -0.6451617231186606
+            ],
+            "t90_idea": 473.71,
+            "t90_other": 1369.05,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 1.0,
+            "f_ok_other": 0.9421000042557717,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs baseline (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "baseline",
+          "preset": "near one",
+          "alpha": 0.1,
+          "beta": 0.05,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.7324253948651023,
+            "se": 0.011959338931493126,
+            "ci_low": -0.7552174415710814,
+            "ci_high": -0.7088341991326528,
+            "rel_change": -0.5192584132205367,
+            "rel_ci": [
+              -0.5300915740055117,
+              -0.5077823090825767
+            ],
+            "t90_idea": 347.52,
+            "t90_other": 728.525,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9999500000476838,
+            "f_ok_other": 0.9272000034153461,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs baseline (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "baseline",
+          "preset": "near one",
+          "alpha": 0.1,
+          "beta": 0.2,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -1.125663046268476,
+            "se": 0.012920081732943924,
+            "ci_low": -1.1519912063521394,
+            "ci_high": -1.1007812237521053,
+            "rel_change": -0.675562720900914,
+            "rel_ci": [
+              -0.6839930924668892,
+              -0.6673888615479735
+            ],
+            "t90_idea": 217.945,
+            "t90_other": 679.14,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 1.0,
+            "f_ok_other": 0.9487000003457069,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs baseline (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        }
+      ],
+      "env_verdicts": {
+        "near zero": "supported",
+        "evenly spaced": "supported",
+        "near one": "supported"
+      },
+      "verdict": "SUPPORTED",
+      "family_size": 12
+    },
+    "neutral_matched": {
+      "rows": [
+        {
+          "idea": "ac1",
+          "comparator": "neutral_matched",
+          "preset": "near zero",
+          "alpha": 0.05,
+          "beta": 0.05,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.2685811894049048,
+            "se": 0.0032547102639127134,
+            "ci_low": -0.27505628024018425,
+            "ci_high": -0.26205988618511467,
+            "rel_change": -0.23553664603456048,
+            "rel_ci": [
+              -0.24047062447362721,
+              -0.2305350579921953
+            ],
+            "t90_idea": 1071.42,
+            "t90_other": 1402.62,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9920500054955482,
+            "f_ok_other": 0.9267750018835068,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs neutral_matched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "neutral_matched",
+          "preset": "near zero",
+          "alpha": 0.05,
+          "beta": 0.2,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.5762673627099923,
+            "se": 0.004515099658397811,
+            "ci_low": -0.5852017359627081,
+            "ci_high": -0.5677964204971895,
+            "rel_change": -0.4380078306407543,
+            "rel_ci": [
+              -0.4430065151395717,
+              -0.43322700699770045
+            ],
+            "t90_idea": 782.29,
+            "t90_other": 1393.845,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9997750002145768,
+            "f_ok_other": 0.9654250046610833,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs neutral_matched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "neutral_matched",
+          "preset": "near zero",
+          "alpha": 0.1,
+          "beta": 0.05,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.3430125908532167,
+            "se": 0.004693509460217257,
+            "ci_low": -0.3519637433619187,
+            "ci_high": -0.3339058431235685,
+            "rel_change": -0.29037072333410097,
+            "rel_ci": [
+              -0.296694378988555,
+              -0.28387879321110676
+            ],
+            "t90_idea": 513.54,
+            "t90_other": 724.91,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9875000059604645,
+            "f_ok_other": 0.8982000008225441,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs neutral_matched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "neutral_matched",
+          "preset": "near zero",
+          "alpha": 0.1,
+          "beta": 0.2,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.6121530640041207,
+            "se": 0.00548548959494854,
+            "ci_low": -0.6222901656594959,
+            "ci_high": -0.6019119655649773,
+            "rel_change": -0.45781774162505373,
+            "rel_ci": [
+              -0.46328613463803914,
+              -0.4522366703735603
+            ],
+            "t90_idea": 380.22,
+            "t90_other": 702.845,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9995750004053116,
+            "f_ok_other": 0.9404750010371208,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs neutral_matched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "neutral_matched",
+          "preset": "evenly spaced",
+          "alpha": 0.05,
+          "beta": 0.05,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.49419638422341433,
+            "se": 0.006843977952274637,
+            "ci_low": -0.5081860666603659,
+            "ci_high": -0.480897632366171,
+            "rel_change": -0.3899390350229711,
+            "rel_ci": [
+              -0.39841417371784826,
+              -0.3817717989781063
+            ],
+            "t90_idea": 855.82,
+            "t90_other": 1406.53,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9958250012993812,
+            "f_ok_other": 0.9139749994874,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs neutral_matched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "neutral_matched",
+          "preset": "evenly spaced",
+          "alpha": 0.05,
+          "beta": 0.2,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.8980152779520995,
+            "se": 0.007717211029416904,
+            "ci_low": -0.9142233482311705,
+            "ci_high": -0.8834864119598357,
+            "rel_change": -0.5926226111980131,
+            "rel_ci": [
+              -0.5991721911383993,
+              -0.5866606744921498
+            ],
+            "t90_idea": 568.125,
+            "t90_other": 1398.91,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9999250000715256,
+            "f_ok_other": 0.946650003194809,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs neutral_matched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "neutral_matched",
+          "preset": "evenly spaced",
+          "alpha": 0.1,
+          "beta": 0.05,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.6140928817417032,
+            "se": 0.009096332011389844,
+            "ci_low": -0.6320737975885381,
+            "ci_high": -0.5962046873198394,
+            "rel_change": -0.45886845695925327,
+            "rel_ci": [
+              -0.46851154213510937,
+              -0.4491014944885129
+            ],
+            "t90_idea": 402.055,
+            "t90_other": 746.64,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9985750004649162,
+            "f_ok_other": 0.9074000020325184,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs neutral_matched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "neutral_matched",
+          "preset": "evenly spaced",
+          "alpha": 0.1,
+          "beta": 0.2,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.9725726395061821,
+            "se": 0.010398386961031339,
+            "ci_low": -0.9936986654817804,
+            "ci_high": -0.9520870059605022,
+            "rel_change": -0.6218909524960079,
+            "rel_ci": [
+              -0.6297951083814555,
+              -0.6140652657088186
+            ],
+            "t90_idea": 266.85,
+            "t90_other": 710.22,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 1.0,
+            "f_ok_other": 0.921825002823025,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs neutral_matched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "neutral_matched",
+          "preset": "near one",
+          "alpha": 0.05,
+          "beta": 0.05,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.6406723686062201,
+            "se": 0.009197619471622977,
+            "ci_low": -0.6586549639348747,
+            "ci_high": -0.624010428310046,
+            "rel_change": -0.4730619916668253,
+            "rel_ci": [
+              -0.4824530140898545,
+              -0.4642086297602065
+            ],
+            "t90_idea": 743.075,
+            "t90_other": 1416.185,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9989250007271767,
+            "f_ok_other": 0.9112250017747283,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs neutral_matched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "neutral_matched",
+          "preset": "near one",
+          "alpha": 0.05,
+          "beta": 0.2,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -1.0794325483487528,
+            "se": 0.010391450302255785,
+            "ci_low": -1.1007504399422956,
+            "ci_high": -1.0605873835270812,
+            "rel_change": -0.6602117156278209,
+            "rel_ci": [
+              -0.667378622352347,
+              -0.653747632350503
+            ],
+            "t90_idea": 473.71,
+            "t90_other": 1402.71,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 1.0,
+            "f_ok_other": 0.927800004184246,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs neutral_matched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "neutral_matched",
+          "preset": "near one",
+          "alpha": 0.1,
+          "beta": 0.05,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.7784737014069418,
+            "se": 0.012006274584649501,
+            "ci_low": -0.8019745999544818,
+            "ci_high": -0.7539135832599034,
+            "rel_change": -0.5408937900244803,
+            "rel_ci": [
+              -0.5515574054342341,
+              -0.5294784803920418
+            ],
+            "t90_idea": 347.52,
+            "t90_other": 762.91,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9999500000476838,
+            "f_ok_other": 0.9040000003576278,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs neutral_matched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "neutral_matched",
+          "preset": "near one",
+          "alpha": 0.1,
+          "beta": 0.2,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -1.1729862120808505,
+            "se": 0.013129834271092105,
+            "ci_low": -1.2008117150783666,
+            "ci_high": -1.1480849128504196,
+            "rel_change": -0.6905584977776793,
+            "rel_ci": [
+              -0.6990501727723387,
+              -0.6827562626000033
+            ],
+            "t90_idea": 217.945,
+            "t90_other": 712.31,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 1.0,
+            "f_ok_other": 0.8987000020081177,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs neutral_matched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        }
+      ],
+      "env_verdicts": {
+        "near zero": "supported",
+        "evenly spaced": "supported",
+        "near one": "supported"
+      },
+      "verdict": "SUPPORTED",
+      "family_size": 12
+    },
+    "ratematched": {
+      "rows": [
+        {
+          "idea": "ac1",
+          "comparator": "ratematched",
+          "preset": "near zero",
+          "alpha": 0.05,
+          "beta": 0.05,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.2646338760215899,
+            "se": 0.003206762077863634,
+            "ci_low": -0.27092122447595046,
+            "ci_high": -0.2585225842703844,
+            "rel_change": -0.23251310610246434,
+            "rel_ci": [
+              -0.23732342571447929,
+              -0.2278084085314348
+            ],
+            "t90_idea": 1071.42,
+            "t90_other": 1396.95,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9920500054955482,
+            "f_ok_other": 0.9369749993085861,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs ratematched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "ratematched",
+          "preset": "near zero",
+          "alpha": 0.05,
+          "beta": 0.2,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.5735709009533849,
+            "se": 0.004468819062476257,
+            "ci_low": -0.5823928103389037,
+            "ci_high": -0.5653996236401408,
+            "rel_change": -0.43649039531482936,
+            "rel_ci": [
+              -0.44143976245191785,
+              -0.43186693801597376
+            ],
+            "t90_idea": 782.29,
+            "t90_other": 1389.92,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9997750002145768,
+            "f_ok_other": 0.9696250051259995,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs ratematched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "ratematched",
+          "preset": "near zero",
+          "alpha": 0.1,
+          "beta": 0.05,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.33182910487202577,
+            "se": 0.004554107121418711,
+            "ci_low": -0.3401689529236435,
+            "ci_high": -0.32312741863423233,
+            "rel_change": -0.28239005157994024,
+            "rel_ci": [
+              -0.28834992275618165,
+              -0.27611838751503603
+            ],
+            "t90_idea": 513.54,
+            "t90_other": 716.775,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9875000059604645,
+            "f_ok_other": 0.9063999989628791,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs ratematched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "ratematched",
+          "preset": "near zero",
+          "alpha": 0.1,
+          "beta": 0.2,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.6090194552435725,
+            "se": 0.005786773436474374,
+            "ci_low": -0.6195364370158816,
+            "ci_high": -0.5982624944769293,
+            "rel_change": -0.4561160897872909,
+            "rel_ci": [
+              -0.4618061334679996,
+              -0.4502339717664311
+            ],
+            "t90_idea": 380.22,
+            "t90_other": 700.755,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9995750004053116,
+            "f_ok_other": 0.9488500025868416,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs ratematched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "ratematched",
+          "preset": "evenly spaced",
+          "alpha": 0.05,
+          "beta": 0.05,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.49557665852308475,
+            "se": 0.006563804471489804,
+            "ci_low": -0.5088541087157633,
+            "ci_high": -0.48281804644340887,
+            "rel_change": -0.39078050563043987,
+            "rel_ci": [
+              -0.3988159241417052,
+              -0.38295791383792555
+            ],
+            "t90_idea": 855.82,
+            "t90_other": 1408.23,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9958250012993812,
+            "f_ok_other": 0.9005250036716461,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs ratematched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "ratematched",
+          "preset": "evenly spaced",
+          "alpha": 0.05,
+          "beta": 0.2,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.8982898873934448,
+            "se": 0.007606055863563084,
+            "ci_low": -0.9135347277619885,
+            "ci_high": -0.8840587954570645,
+            "rel_change": -0.5927344655163399,
+            "rel_ci": [
+              -0.5988960778468786,
+              -0.5868971954040353
+            ],
+            "t90_idea": 568.125,
+            "t90_other": 1399.51,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9999250000715256,
+            "f_ok_other": 0.9342500028014183,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs ratematched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "ratematched",
+          "preset": "evenly spaced",
+          "alpha": 0.1,
+          "beta": 0.05,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.6376520209919143,
+            "se": 0.009262687137364074,
+            "ci_low": -0.6557346838944964,
+            "ci_high": -0.6194261956533076,
+            "rel_change": -0.47146804979292867,
+            "rel_ci": [
+              -0.48093942297764913,
+              -0.4617467989723264
+            ],
+            "t90_idea": 402.055,
+            "t90_other": 764.47,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9985750004649162,
+            "f_ok_other": 0.8964000025391579,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs ratematched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "ratematched",
+          "preset": "evenly spaced",
+          "alpha": 0.1,
+          "beta": 0.2,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.9777791142702742,
+            "se": 0.010947859946568774,
+            "ci_low": -0.9997693192356035,
+            "ci_high": -0.9566202240794729,
+            "rel_change": -0.6238544518196321,
+            "rel_ci": [
+              -0.6320356863290124,
+              -0.6158108325321798
+            ],
+            "t90_idea": 266.85,
+            "t90_other": 715.1,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 1.0,
+            "f_ok_other": 0.9192250019311905,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs ratematched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "ratematched",
+          "preset": "near one",
+          "alpha": 0.05,
+          "beta": 0.05,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.6496084625952722,
+            "se": 0.009009641910202738,
+            "ci_low": -0.6669906228405873,
+            "ci_high": -0.6323880880878895,
+            "rel_change": -0.47774978276996827,
+            "rel_ci": [
+              -0.4867491786748762,
+              -0.46867855766085986
+            ],
+            "t90_idea": 743.075,
+            "t90_other": 1428.625,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9989250007271767,
+            "f_ok_other": 0.8980750001966953,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs ratematched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "ratematched",
+          "preset": "near one",
+          "alpha": 0.05,
+          "beta": 0.2,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -1.0789555054820366,
+            "se": 0.010084444745896367,
+            "ci_low": -1.0988959758223111,
+            "ci_high": -1.0597356547884018,
+            "rel_change": -0.6600495833816262,
+            "rel_ci": [
+              -0.6667612156396019,
+              -0.6534525936294975
+            ],
+            "t90_idea": 473.71,
+            "t90_other": 1401.56,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 1.0,
+            "f_ok_other": 0.9177250018948689,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs ratematched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "ratematched",
+          "preset": "near one",
+          "alpha": 0.1,
+          "beta": 0.05,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -0.8515614887613419,
+            "se": 0.012494776432200323,
+            "ci_low": -0.8767148071800263,
+            "ci_high": -0.8269344373935689,
+            "rel_change": -0.5732519508634307,
+            "rel_ci": [
+              -0.5838522057514501,
+              -0.5626119262719076
+            ],
+            "t90_idea": 347.52,
+            "t90_other": 821.985,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 0.9999500000476838,
+            "f_ok_other": 0.8785000022500753,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs ratematched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        },
+        {
+          "idea": "ac1",
+          "comparator": "ratematched",
+          "preset": "near one",
+          "alpha": 0.1,
+          "beta": 0.2,
+          "params": {
+            "eta": 0.2,
+            "s": 30.0
+          },
+          "t90": {
+            "mean": -1.1876076703065999,
+            "se": 0.013552507128062065,
+            "ci_low": -1.213885291492636,
+            "ci_high": -1.161555298890426,
+            "rel_change": -0.6950500671094024,
+            "rel_ci": [
+              -0.7029590561180545,
+              -0.6870010048687494
+            ],
+            "t90_idea": 217.945,
+            "t90_other": 724.615,
+            "p_faster20": 0.0,
+            "p_not_20": 1.0,
+            "p_faster": 0.0
+          },
+          "f_lock": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "f_ok_idea": 1.0,
+            "f_ok_other": 0.9133999993652105,
+            "f_idea": 0.0,
+            "f_other": 0.0,
+            "p_noninf": 0.0,
+            "p_worse": 1.0
+          },
+          "censored": [
+            0.0,
+            0.0
+          ],
+          "t90_evaluable": true,
+          "p_improve20": 0.0,
+          "p_improve": 0.0,
+          "p_reject": 1.0,
+          "p_improve20_holm": 0.0,
+          "holm_family": "ac1 vs ratematched (n=12)",
+          "p_reject_holm": 1.0,
+          "status": "improves"
+        }
+      ],
+      "env_verdicts": {
+        "near zero": "supported",
+        "evenly spaced": "supported",
+        "near one": "supported"
+      },
+      "verdict": "SUPPORTED",
+      "family_size": 12
+    }
+  },
+  "h5": {
+    "ratio": [
+      {
+        "mean": -0.9633028912834222,
+        "se": 0.010685925942579928,
+        "ci_low": -0.9842286835608887,
+        "ci_high": -0.9406452738368052,
+        "ratio_mcl": 0.3838602918938537,
+        "ratio_cl": 1.0038803703167944,
+        "p_smaller": 0.0,
+        "gap_mcl": -0.9534083322746517,
+        "gap_cl": 0.009894559008770551,
+        "abs_gap_diff": 0.9435137732658812,
+        "abs_gap_ci": [
+          0.9156296673634399,
+          0.9692507508716666
+        ],
+        "p_abs_gap_smaller": 1.0,
+        "p_noninf_all_envs": 0.0,
+        "p_cell": 0.0,
+        "p_reject": 1.0,
+        "alpha": 0.05,
+        "beta": 0.05,
+        "p_cell_holm": 0.0,
+        "holm_family": "ac2 ratio (n=4)",
+        "p_reject_holm": 1.0,
+        "status": "improves"
+      },
+      {
+        "mean": -1.0934742075856292,
+        "se": 0.01235908788470549,
+        "ci_low": -1.118600862998112,
+        "ci_high": -1.0702051285152498,
+        "ratio_mcl": 0.33742018446257543,
+        "ratio_cl": 1.0033125159782332,
+        "p_smaller": 0.0,
+        "gap_mcl": -1.0838276756598872,
+        "gap_cl": 0.009646531925741915,
+        "abs_gap_diff": 1.0741811437341453,
+        "abs_gap_ci": [
+          1.0412630604797728,
+          1.105951239938769
+        ],
+        "p_abs_gap_smaller": 1.0,
+        "p_noninf_all_envs": 0.0,
+        "p_cell": 0.0,
+        "p_reject": 1.0,
+        "alpha": 0.05,
+        "beta": 0.2,
+        "p_cell_holm": 0.0,
+        "holm_family": "ac2 ratio (n=4)",
+        "p_reject_holm": 1.0,
+        "status": "improves"
+      },
+      {
+        "mean": -0.751381382335979,
+        "se": 0.013170329492716945,
+        "ci_low": -0.7759755017468325,
+        "ci_high": -0.7252028955873013,
+        "ratio_mcl": 0.4610801460695752,
+        "ratio_cl": 0.9735355684430871,
+        "p_smaller": 0.0,
+        "gap_mcl": -0.7689516070237196,
+        "gap_cl": -0.017570224687740624,
+        "abs_gap_diff": 0.751381382335979,
+        "abs_gap_ci": [
+          0.7252028955873011,
+          0.7758751113243302
+        ],
+        "p_abs_gap_smaller": 1.0,
+        "p_noninf_all_envs": 0.0,
+        "p_cell": 0.0,
+        "p_reject": 1.0,
+        "alpha": 0.1,
+        "beta": 0.05,
+        "p_cell_holm": 0.0,
+        "holm_family": "ac2 ratio (n=4)",
+        "p_reject_holm": 1.0,
+        "status": "improves"
+      },
+      {
+        "mean": -1.0219081650573187,
+        "se": 0.01532534458063795,
+        "ci_low": -1.0508139943714154,
+        "ci_high": -0.9932787045414375,
+        "ratio_mcl": 0.3626992941522024,
+        "ratio_cl": 1.0038578201843509,
+        "p_smaller": 0.0,
+        "gap_mcl": -1.0084131439630823,
+        "gap_cl": 0.013495021094236379,
+        "abs_gap_diff": 0.994918122868846,
+        "abs_gap_ci": [
+          0.9569699220380488,
+          1.032416445766162
+        ],
+        "p_abs_gap_smaller": 1.0,
+        "p_noninf_all_envs": 0.0,
+        "p_cell": 0.0,
+        "p_reject": 1.0,
+        "alpha": 0.1,
+        "beta": 0.2,
+        "p_cell_holm": 0.0,
+        "holm_family": "ac2 ratio (n=4)",
+        "p_reject_holm": 1.0,
+        "status": "improves"
+      }
+    ],
+    "per_env": [
+      {
+        "idea": "ac2",
+        "comparator": "baseline",
+        "preset": "near zero",
+        "alpha": 0.05,
+        "beta": 0.05,
+        "params": {
+          "eta_b": 0.003,
+          "cap": 8.0
+        },
+        "t90": {
+          "mean": -1.1420939408768775,
+          "se": 0.008287232074895564,
+          "ci_low": -1.1584763288045357,
+          "ci_high": -1.1253030258429049,
+          "rel_change": -0.6808499596584183,
+          "rel_ci": [
+            -0.6860358051778511,
+            -0.6754458958251768
+          ],
+          "t90_idea": 444.23,
+          "t90_other": 1387.965,
+          "p_faster20": 0.0,
+          "p_not_20": 1.0,
+          "p_faster": 0.0
+        },
+        "f_lock": {
+          "mean": 0.0,
+          "se": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "f_ok_idea": 0.9999750000238419,
+          "f_ok_other": 0.9327500000596046,
+          "f_idea": 0.0,
+          "f_other": 0.0,
+          "p_noninf": 0.0,
+          "p_worse": 1.0
+        },
+        "censored": [
+          0.0,
+          0.0
+        ],
+        "t90_evaluable": true,
+        "p_improve20": 0.0,
+        "p_improve": 0.0,
+        "p_reject": 1.0,
+        "p_improve_holm": 0.0,
+        "holm_family": "ac2 vs baseline per env (n=12)",
+        "p_reject_holm": 1.0,
+        "status": "improves"
+      },
+      {
+        "idea": "ac2",
+        "comparator": "baseline",
+        "preset": "evenly spaced",
+        "alpha": 0.05,
+        "beta": 0.05,
+        "params": {
+          "eta_b": 0.003,
+          "cap": 3.0
+        },
+        "t90": {
+          "mean": -0.44929537190721236,
+          "se": 0.009684944845284316,
+          "ci_low": -0.46851392631034555,
+          "ci_high": -0.4302113194110593,
+          "rel_change": -0.36192239934122883,
+          "rel_ci": [
+            -0.3740682418162449,
+            -0.34962835595195974
+          ],
+          "t90_idea": 883.675,
+          "t90_other": 1379.685,
+          "p_faster20": 0.0,
+          "p_not_20": 1.0,
+          "p_faster": 0.0
+        },
+        "f_lock": {
+          "mean": 0.0,
+          "se": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "f_ok_idea": 0.9941750016808509,
+          "f_ok_other": 0.9224499987065792,
+          "f_idea": 0.0,
+          "f_other": 0.0,
+          "p_noninf": 0.0,
+          "p_worse": 1.0
+        },
+        "censored": [
+          0.0,
+          0.0
+        ],
+        "t90_evaluable": true,
+        "p_improve20": 0.0,
+        "p_improve": 0.0,
+        "p_reject": 1.0,
+        "p_improve_holm": 0.0,
+        "holm_family": "ac2 vs baseline per env (n=12)",
+        "p_reject_holm": 1.0,
+        "status": "improves"
+      },
+      {
+        "idea": "ac2",
+        "comparator": "baseline",
+        "preset": "near one",
+        "alpha": 0.05,
+        "beta": 0.05,
+        "params": {
+          "eta_b": 0.003,
+          "cap": 3.0
+        },
+        "t90": {
+          "mean": -0.17879104959345532,
+          "se": 0.007920058879898493,
+          "ci_low": -0.1949789476073518,
+          "ci_high": -0.16407441929816338,
+          "rel_change": -0.16371937768179412,
+          "rel_ci": [
+            -0.1771480191233329,
+            -0.1513211385551766
+          ],
+          "t90_idea": 1157.27,
+          "t90_other": 1382.6,
+          "p_faster20": 0.9999999892837523,
+          "p_not_20": 1.071624766701973e-08,
+          "p_faster": 0.0
+        },
+        "f_lock": {
+          "mean": 0.0,
+          "se": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "f_ok_idea": 0.9658250012993812,
+          "f_ok_other": 0.9220500036329031,
+          "f_idea": 0.0,
+          "f_other": 0.0,
+          "p_noninf": 0.0,
+          "p_worse": 1.0
+        },
+        "censored": [
+          0.0,
+          0.0
+        ],
+        "t90_evaluable": true,
+        "p_improve20": 0.9999999892837523,
+        "p_improve": 0.0,
+        "p_reject": 1.071624766701973e-08,
+        "p_improve_holm": 0.0,
+        "holm_family": "ac2 vs baseline per env (n=12)",
+        "p_reject_holm": 1.1787872433721702e-07,
+        "status": "improves"
+      },
+      {
+        "idea": "ac2",
+        "comparator": "baseline",
+        "preset": "near zero",
+        "alpha": 0.05,
+        "beta": 0.2,
+        "params": {
+          "eta_b": 0.003,
+          "cap": 8.0
+        },
+        "t90": {
+          "mean": -1.2891303335331628,
+          "se": 0.010292052359311866,
+          "ci_low": -1.3104507167223807,
+          "ci_high": -1.2694839400111342,
+          "rel_change": -0.7244897190143447,
+          "rel_ci": [
+            -0.7303015286245027,
+            -0.719023414856333
+          ],
+          "t90_idea": 380.475,
+          "t90_other": 1373.585,
+          "p_faster20": 0.0,
+          "p_not_20": 1.0,
+          "p_faster": 0.0
+        },
+        "f_lock": {
+          "mean": 0.0,
+          "se": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "f_ok_idea": 1.0,
+          "f_ok_other": 0.969100006222725,
+          "f_idea": 0.0,
+          "f_other": 0.0,
+          "p_noninf": 0.0,
+          "p_worse": 1.0
+        },
+        "censored": [
+          0.0,
+          0.0
+        ],
+        "t90_evaluable": true,
+        "p_improve20": 0.0,
+        "p_improve": 0.0,
+        "p_reject": 1.0,
+        "p_improve_holm": 0.0,
+        "holm_family": "ac2 vs baseline per env (n=12)",
+        "p_reject_holm": 1.0,
+        "status": "improves"
+      },
+      {
+        "idea": "ac2",
+        "comparator": "baseline",
+        "preset": "evenly spaced",
+        "alpha": 0.05,
+        "beta": 0.2,
+        "params": {
+          "eta_b": 0.003,
+          "cap": 3.0
+        },
+        "t90": {
+          "mean": -0.4954643351482207,
+          "se": 0.010171281411582607,
+          "ci_low": -0.5167670310475934,
+          "ci_high": -0.4762639629539406,
+          "rel_change": -0.39071207219753423,
+          "rel_ci": [
+            -0.40355427521505816,
+            -0.3789004866546778
+          ],
+          "t90_idea": 836.265,
+          "t90_other": 1366.61,
+          "p_faster20": 0.0,
+          "p_not_20": 1.0,
+          "p_faster": 0.0
+        },
+        "f_lock": {
+          "mean": 0.0,
+          "se": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "f_ok_idea": 0.9955250009894371,
+          "f_ok_other": 0.9522750045359135,
+          "f_idea": 0.0,
+          "f_other": 0.0,
+          "p_noninf": 0.0,
+          "p_worse": 1.0
+        },
+        "censored": [
+          0.0,
+          0.0
+        ],
+        "t90_evaluable": true,
+        "p_improve20": 0.0,
+        "p_improve": 0.0,
+        "p_reject": 1.0,
+        "p_improve_holm": 0.0,
+        "holm_family": "ac2 vs baseline per env (n=12)",
+        "p_reject_holm": 1.0,
+        "status": "improves"
+      },
+      {
+        "idea": "ac2",
+        "comparator": "baseline",
+        "preset": "near one",
+        "alpha": 0.05,
+        "beta": 0.2,
+        "params": {
+          "eta_b": 0.003,
+          "cap": 3.0
+        },
+        "t90": {
+          "mean": -0.19565612594753376,
+          "se": 0.007935529734355675,
+          "ci_low": -0.21188947691069968,
+          "ci_high": -0.1804205963668714,
+          "rel_change": -0.1777050480367145,
+          "rel_ci": [
+            -0.19094588821491343,
+            -0.16508102633516553
+          ],
+          "t90_idea": 1127.6,
+          "t90_other": 1369.05,
+          "p_faster20": 0.9997337409254127,
+          "p_not_20": 0.0002662590745873272,
+          "p_faster": 0.0
+        },
+        "f_lock": {
+          "mean": 0.0,
+          "se": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "f_ok_idea": 0.9753500030934811,
+          "f_ok_other": 0.9421000042557717,
+          "f_idea": 0.0,
+          "f_other": 0.0,
+          "p_noninf": 0.0,
+          "p_worse": 1.0
+        },
+        "censored": [
+          0.0,
+          0.0
+        ],
+        "t90_evaluable": true,
+        "p_improve20": 0.9997337409254127,
+        "p_improve": 0.0,
+        "p_reject": 0.0002662590745873272,
+        "p_improve_holm": 0.0,
+        "holm_family": "ac2 vs baseline per env (n=12)",
+        "p_reject_holm": 0.0026625907458732723,
+        "status": "improves"
+      },
+      {
+        "idea": "ac2",
+        "comparator": "baseline",
+        "preset": "near zero",
+        "alpha": 0.1,
+        "beta": 0.05,
+        "params": {
+          "eta_b": 0.003,
+          "cap": 8.0
+        },
+        "t90": {
+          "mean": -0.9082683236641068,
+          "se": 0.01079265789663765,
+          "ci_low": -0.9281562822490405,
+          "ci_high": -0.8876542953883934,
+          "rel_change": -0.5967781304191747,
+          "rel_ci": [
+            -0.6047181729342999,
+            -0.5883798394889845
+          ],
+          "t90_idea": 287.88,
+          "t90_other": 709.245,
+          "p_faster20": 0.0,
+          "p_not_20": 1.0,
+          "p_faster": 0.0
+        },
+        "f_lock": {
+          "mean": 0.0,
+          "se": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "f_ok_idea": 1.0,
+          "f_ok_other": 0.908699999153614,
+          "f_idea": 0.0,
+          "f_other": 0.0,
+          "p_noninf": 0.0,
+          "p_worse": 1.0
+        },
+        "censored": [
+          0.0,
+          0.0
+        ],
+        "t90_evaluable": true,
+        "p_improve20": 0.0,
+        "p_improve": 0.0,
+        "p_reject": 1.0,
+        "p_improve_holm": 0.0,
+        "holm_family": "ac2 vs baseline per env (n=12)",
+        "p_reject_holm": 1.0,
+        "status": "improves"
+      },
+      {
+        "idea": "ac2",
+        "comparator": "baseline",
+        "preset": "evenly spaced",
+        "alpha": 0.1,
+        "beta": 0.05,
+        "params": {
+          "eta_b": 0.003,
+          "cap": 3.0
+        },
+        "t90": {
+          "mean": -0.40151447916959904,
+          "se": 0.011508315699336162,
+          "ci_low": -0.4257946577763983,
+          "ci_high": -0.3789688137466112,
+          "rel_change": -0.3306943713601458,
+          "rel_ci": [
+            -0.3467495317469549,
+            -0.31543303858789695
+          ],
+          "t90_idea": 485.935,
+          "t90_other": 721.15,
+          "p_faster20": 0.0,
+          "p_not_20": 1.0,
+          "p_faster": 0.0
+        },
+        "f_lock": {
+          "mean": 0.0,
+          "se": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "f_ok_idea": 0.9949500006437302,
+          "f_ok_other": 0.9218250024318695,
+          "f_idea": 0.0,
+          "f_other": 0.0,
+          "p_noninf": 0.0,
+          "p_worse": 1.0
+        },
+        "censored": [
+          0.0,
+          0.0
+        ],
+        "t90_evaluable": true,
+        "p_improve20": 0.0,
+        "p_improve": 0.0,
+        "p_reject": 1.0,
+        "p_improve_holm": 0.0,
+        "holm_family": "ac2 vs baseline per env (n=12)",
+        "p_reject_holm": 1.0,
+        "status": "improves"
+      },
+      {
+        "idea": "ac2",
+        "comparator": "baseline",
+        "preset": "near one",
+        "alpha": 0.1,
+        "beta": 0.05,
+        "params": {
+          "eta_b": 0.003,
+          "cap": 3.0
+        },
+        "t90": {
+          "mean": -0.15688694132812775,
+          "se": 0.008999702159415136,
+          "ci_low": -0.17469500258973142,
+          "ci_high": -0.139314666845659,
+          "rel_change": -0.14519930401384917,
+          "rel_ci": [
+            -0.16028690796487488,
+            -0.1300457603720745
+          ],
+          "t90_idea": 624.36,
+          "t90_other": 728.525,
+          "p_faster20": 0.9999999999999094,
+          "p_not_20": 9.059419880941277e-14,
+          "p_faster": 0.0
+        },
+        "f_lock": {
+          "mean": 0.0,
+          "se": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "f_ok_idea": 0.9603750011324883,
+          "f_ok_other": 0.9272000034153461,
+          "f_idea": 0.0,
+          "f_other": 0.0,
+          "p_noninf": 0.0,
+          "p_worse": 1.0
+        },
+        "censored": [
+          0.0,
+          0.0
+        ],
+        "t90_evaluable": true,
+        "p_improve20": 0.9999999999999094,
+        "p_improve": 0.0,
+        "p_reject": 9.059419880941277e-14,
+        "p_improve_holm": 0.0,
+        "holm_family": "ac2 vs baseline per env (n=12)",
+        "p_reject_holm": 1.0871303857129533e-12,
+        "status": "improves"
+      },
+      {
+        "idea": "ac2",
+        "comparator": "baseline",
+        "preset": "near zero",
+        "alpha": 0.1,
+        "beta": 0.2,
+        "params": {
+          "eta_b": 0.003,
+          "cap": 8.0
+        },
+        "t90": {
+          "mean": -1.2463353775406183,
+          "se": 0.012840400814795592,
+          "ci_low": -1.2715584483636742,
+          "ci_high": -1.220863683243666,
+          "rel_change": -0.7124433450723231,
+          "rel_ci": [
+            -0.7196056989436546,
+            -0.7050247083425907
+          ],
+          "t90_idea": 197.575,
+          "t90_other": 681.76,
+          "p_faster20": 0.0,
+          "p_not_20": 1.0,
+          "p_faster": 0.0
+        },
+        "f_lock": {
+          "mean": 0.0,
+          "se": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "f_ok_idea": 1.0,
+          "f_ok_other": 0.9504750010371208,
+          "f_idea": 0.0,
+          "f_other": 0.0,
+          "p_noninf": 0.0,
+          "p_worse": 1.0
+        },
+        "censored": [
+          0.0,
+          0.0
+        ],
+        "t90_evaluable": true,
+        "p_improve20": 0.0,
+        "p_improve": 0.0,
+        "p_reject": 1.0,
+        "p_improve_holm": 0.0,
+        "holm_family": "ac2 vs baseline per env (n=12)",
+        "p_reject_holm": 1.0,
+        "status": "improves"
+      },
+      {
+        "idea": "ac2",
+        "comparator": "baseline",
+        "preset": "evenly spaced",
+        "alpha": 0.1,
+        "beta": 0.2,
+        "params": {
+          "eta_b": 0.003,
+          "cap": 3.0
+        },
+        "t90": {
+          "mean": -0.5073810395500578,
+          "se": 0.01474253508334673,
+          "ci_low": -0.5372280837695792,
+          "ci_high": -0.4805715927584025,
+          "rel_change": -0.3979296858317376,
+          "rel_ci": [
+            -0.415634177438196,
+            -0.38157019923496893
+          ],
+          "t90_idea": 414.065,
+          "t90_other": 681.815,
+          "p_faster20": 0.0,
+          "p_not_20": 1.0,
+          "p_faster": 0.0
+        },
+        "f_lock": {
+          "mean": 0.0,
+          "se": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "f_ok_idea": 0.9910749995708465,
+          "f_ok_other": 0.9455500015616417,
+          "f_idea": 0.0,
+          "f_other": 0.0,
+          "p_noninf": 0.0,
+          "p_worse": 1.0
+        },
+        "censored": [
+          0.0,
+          0.0
+        ],
+        "t90_evaluable": true,
+        "p_improve20": 0.0,
+        "p_improve": 0.0,
+        "p_reject": 1.0,
+        "p_improve_holm": 0.0,
+        "holm_family": "ac2 vs baseline per env (n=12)",
+        "p_reject_holm": 1.0,
+        "status": "improves"
+      },
+      {
+        "idea": "ac2",
+        "comparator": "baseline",
+        "preset": "near one",
+        "alpha": 0.1,
+        "beta": 0.2,
+        "params": {
+          "eta_b": 0.003,
+          "cap": 3.0
+        },
+        "t90": {
+          "mean": -0.2244272124832996,
+          "se": 0.011145225727310585,
+          "ci_low": -0.24584132583603424,
+          "ci_high": -0.2027151826480258,
+          "rel_change": -0.20102627010280916,
+          "rel_ci": [
+            -0.21795369437525614,
+            -0.18348923525542693
+          ],
+          "t90_idea": 544.735,
+          "t90_other": 679.14,
+          "p_faster20": 0.45415285862244525,
+          "p_not_20": 0.5458471413775547,
+          "p_faster": 0.0
+        },
+        "f_lock": {
+          "mean": 0.0,
+          "se": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "f_ok_idea": 0.9768999999761582,
+          "f_ok_other": 0.9487000003457069,
+          "f_idea": 0.0,
+          "f_other": 0.0,
+          "p_noninf": 0.0,
+          "p_worse": 1.0
+        },
+        "censored": [
+          0.0,
+          0.0
+        ],
+        "t90_evaluable": true,
+        "p_improve20": 0.45415285862244525,
+        "p_improve": 0.0,
+        "p_reject": 0.5458471413775547,
+        "p_improve_holm": 0.0,
+        "holm_family": "ac2 vs baseline per env (n=12)",
+        "p_reject_holm": 1.0,
+        "status": "improves"
+      }
+    ],
+    "verdict": "SUPPORTED",
+    "verdict_literal": "SUPPORTED",
+    "verdict_intended_gap": "REJECTED (gap larger than CL in every cell)",
+    "family_sizes": {
+      "ratio": 4,
+      "per_env": 12
+    }
+  },
+  "exploratory": [
+    {
+      "idea": "ac1",
+      "comparator": "baseline",
+      "preset": "evenly spaced",
+      "alpha": 0.1,
+      "beta": 0.002,
+      "t90": {
+        "mean": -0.12260687669985881,
+        "se": 0.006057118318825498,
+        "ci_low": -0.13535971184321863,
+        "ci_high": -0.11109022941736968,
+        "rel_change": -0.11538864445132879,
+        "rel_ci": [
+          -0.1265983177535942,
+          -0.1051419972299722
+        ],
+        "t90_idea": 1314.505,
+        "t90_other": 1480.425,
+        "p_faster20": 1.0,
+        "p_not_20": 0.0,
+        "p_faster": 0.0
+      },
+      "f_lock": {
+        "mean": -0.0056249999301508065,
+        "se": 0.000526839319048958,
+        "ci_low": -0.006625624934793449,
+        "ci_high": -0.004624999938416295,
+        "f_ok_idea": 0.8329249989986419,
+        "f_ok_other": 0.6769499984383583,
+        "f_idea": 0.004974999893456697,
+        "f_other": 0.010599999823607504,
+        "p_noninf": 0.0,
+        "p_worse": 1.0
+      },
+      "censored": [
+        0.12,
+        0.785
+      ],
+      "t90_evaluable": false,
+      "p_improve20": 1.0,
+      "p_improve": 0.0,
+      "p_reject": 0.0
+    },
+    {
+      "idea": "ratematched",
+      "comparator": "baseline",
+      "preset": "evenly spaced",
+      "alpha": 0.1,
+      "beta": 0.002,
+      "t90": {
+        "mean": 0.013786687440997297,
+        "se": 0.0026281653135651565,
+        "ci_low": 0.009044301336084483,
+        "ci_high": 0.0189861955839937,
+        "rel_change": 0.013882162071374715,
+        "rel_ci": [
+          0.009085324611766366,
+          0.019167579507052723
+        ],
+        "t90_idea": 1500.0,
+        "t90_other": 1480.425,
+        "p_faster20": 1.0,
+        "p_not_20": 0.0,
+        "p_faster": 0.9999999221743516
+      },
+      "f_lock": {
+        "mean": 0.03417500000447035,
+        "se": 0.0011335326869046961,
+        "ci_low": 0.03197500015294645,
+        "ci_high": 0.03645062500960193,
+        "f_ok_idea": 0.6175750003755093,
+        "f_ok_other": 0.6769499984383583,
+        "f_idea": 0.04477499982807785,
+        "f_other": 0.010599999823607504,
+        "p_noninf": 0.9998848268450223,
+        "p_worse": 0.00011517315497766578
+      },
+      "censored": [
+        1.0,
+        0.785
+      ],
+      "t90_evaluable": false,
+      "p_improve20": 1.0,
+      "p_improve": 0.9999999221743516,
+      "p_reject": 0.0
+    },
+    {
+      "idea": "ac2",
+      "comparator": "baseline",
+      "preset": "evenly spaced",
+      "alpha": 0.1,
+      "beta": 0.002,
+      "t90": {
+        "mean": 0.011850824903941723,
+        "se": 0.002867597576052544,
+        "ci_low": 0.006822951820655143,
+        "ci_high": 0.017326482982060028,
+        "rel_change": 0.011921324145536483,
+        "rel_ci": [
+          0.0068462811846223826,
+          0.017477457178500355
+        ],
+        "t90_idea": 1497.27,
+        "t90_other": 1480.425,
+        "p_faster20": 1.0,
+        "p_not_20": 0.0,
+        "p_faster": 0.9999820710709588
+      },
+      "f_lock": {
+        "mean": 0.07242500043008476,
+        "se": 0.0020998855931297746,
+        "ci_low": 0.06832500045676716,
+        "ci_high": 0.07672500042722095,
+        "f_ok_idea": 0.6895499995350838,
+        "f_ok_other": 0.6769499984383583,
+        "f_idea": 0.08302500025369226,
+        "f_other": 0.010599999823607504,
+        "p_noninf": 1.0,
+        "p_worse": 0.0
+      },
+      "censored": [
+        0.97,
+        0.785
+      ],
+      "t90_evaluable": false,
+      "p_improve20": 1.0,
+      "p_improve": 1.0,
+      "p_reject": 0.0
+    },
+    {
+      "idea": "ac1",
+      "comparator": "ratematched",
+      "preset": "evenly spaced",
+      "alpha": 0.1,
+      "beta": 0.002,
+      "t90": {
+        "mean": -0.13639356414085607,
+        "se": 0.006753802284066669,
+        "ci_low": -0.15053515852556115,
+        "ci_high": -0.12346037622779701,
+        "rel_change": -0.12750081948241554,
+        "rel_ci": [
+          -0.13975251555744916,
+          -0.11614333771471252
+        ],
+        "t90_idea": 1314.505,
+        "t90_other": 1500.0,
+        "p_faster20": 1.0,
+        "p_not_20": 0.0,
+        "p_faster": 0.0
+      },
+      "f_lock": {
+        "mean": -0.039799999934621154,
+        "se": 0.001229781206217722,
+        "ci_low": -0.042199999980861325,
+        "ci_high": -0.037400000061606986,
+        "f_ok_idea": 0.8329249989986419,
+        "f_ok_other": 0.6175750003755093,
+        "f_idea": 0.004974999893456697,
+        "f_other": 0.04477499982807785,
+        "p_noninf": 0.0,
+        "p_worse": 1.0
+      },
+      "censored": [
+        0.12,
+        1.0
+      ],
+      "t90_evaluable": false,
+      "p_improve20": 1.0,
+      "p_improve": 0.0,
+      "p_reject": 0.0
+    },
+    {
+      "idea": "ac1",
+      "comparator": "baseline",
+      "preset": "evenly spaced",
+      "alpha": 0.1,
+      "beta": 0.01,
+      "t90": {
+        "mean": -0.3531835491501439,
+        "se": 0.008450006867143993,
+        "ci_low": -0.37026708011650195,
+        "ci_high": -0.3366598025830836,
+        "rel_change": -0.29755175223522257,
+        "rel_ci": [
+          -0.30945012613467926,
+          -0.2858482488374824
+        ],
+        "t90_idea": 629.68,
+        "t90_other": 899.365,
+        "p_faster20": 0.0,
+        "p_not_20": 1.0,
+        "p_faster": 0.0
+      },
+      "f_lock": {
+        "mean": 0.0,
+        "se": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "f_ok_idea": 0.9782250049710274,
+        "f_ok_other": 0.8679499995708465,
+        "f_idea": 0.0,
+        "f_other": 0.0,
+        "p_noninf": 0.0,
+        "p_worse": 1.0
+      },
+      "censored": [
+        0.0,
+        0.0
+      ],
+      "t90_evaluable": true,
+      "p_improve20": 0.0,
+      "p_improve": 0.0,
+      "p_reject": 1.0
+    },
+    {
+      "idea": "ratematched",
+      "comparator": "baseline",
+      "preset": "evenly spaced",
+      "alpha": 0.1,
+      "beta": 0.01,
+      "t90": {
+        "mean": 0.11752665308765466,
+        "se": 0.006845054345358181,
+        "ci_low": 0.10370982349358926,
+        "ci_high": 0.13072491560549448,
+        "rel_change": 0.12471160658128255,
+        "rel_ci": [
+          0.10927852164305851,
+          0.13965423709265035
+        ],
+        "t90_idea": 1011.365,
+        "t90_other": 899.365,
+        "p_faster20": 1.0,
+        "p_not_20": 0.0,
+        "p_faster": 1.0
+      },
+      "f_lock": {
+        "mean": 0.0,
+        "se": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "f_ok_idea": 0.8236250004172325,
+        "f_ok_other": 0.8679499995708465,
+        "f_idea": 0.0,
+        "f_other": 0.0,
+        "p_noninf": 0.0,
+        "p_worse": 1.0
+      },
+      "censored": [
+        0.0,
+        0.0
+      ],
+      "t90_evaluable": true,
+      "p_improve20": 1.0,
+      "p_improve": 1.0,
+      "p_reject": 0.0
+    },
+    {
+      "idea": "ac2",
+      "comparator": "baseline",
+      "preset": "evenly spaced",
+      "alpha": 0.1,
+      "beta": 0.01,
+      "t90": {
+        "mean": -0.12991500806606798,
+        "se": 0.011644296977147054,
+        "ci_low": -0.15322220509446619,
+        "ci_high": -0.10737384145927847,
+        "rel_change": -0.1218299348789803,
+        "rel_ci": [
+          -0.1420609378009524,
+          -0.10181017037848539
+        ],
+        "t90_idea": 793.395,
+        "t90_other": 899.365,
+        "p_faster20": 0.9999999999999993,
+        "p_not_20": 6.661338147750939e-16,
+        "p_faster": 0.0
+      },
+      "f_lock": {
+        "mean": 0.0,
+        "se": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "f_ok_idea": 0.9466500034928322,
+        "f_ok_other": 0.8679499995708465,
+        "f_idea": 0.0,
+        "f_other": 0.0,
+        "p_noninf": 0.0,
+        "p_worse": 1.0
+      },
+      "censored": [
+        0.0,
+        0.0
+      ],
+      "t90_evaluable": true,
+      "p_improve20": 0.9999999999999993,
+      "p_improve": 0.0,
+      "p_reject": 6.661338147750939e-16
+    },
+    {
+      "idea": "ac1",
+      "comparator": "ratematched",
+      "preset": "evenly spaced",
+      "alpha": 0.1,
+      "beta": 0.01,
+      "t90": {
+        "mean": -0.4707102022377985,
+        "se": 0.00916125963028497,
+        "ci_low": -0.4889746422762611,
+        "ci_high": -0.4531088700005708,
+        "rel_change": -0.3754414521425926,
+        "rel_ci": [
+          -0.3867451224554703,
+          -0.3643510732398123
+        ],
+        "t90_idea": 629.68,
+        "t90_other": 1011.365,
+        "p_faster20": 0.0,
+        "p_not_20": 1.0,
+        "p_faster": 0.0
+      },
+      "f_lock": {
+        "mean": 0.0,
+        "se": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "f_ok_idea": 0.9782250049710274,
+        "f_ok_other": 0.8236250004172325,
+        "f_idea": 0.0,
+        "f_other": 0.0,
+        "p_noninf": 0.0,
+        "p_worse": 1.0
+      },
+      "censored": [
+        0.0,
+        0.0
+      ],
+      "t90_evaluable": true,
+      "p_improve20": 0.0,
+      "p_improve": 0.0,
+      "p_reject": 1.0
+    }
+  ],
+  "holm_ready": [
+    {
+      "idea": "ac1",
+      "comparator": "baseline",
+      "preset": "near zero",
+      "alpha": 0.05,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "baseline",
+      "preset": "near zero",
+      "alpha": 0.05,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "baseline",
+      "preset": "near zero",
+      "alpha": 0.1,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "baseline",
+      "preset": "near zero",
+      "alpha": 0.1,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "baseline",
+      "preset": "evenly spaced",
+      "alpha": 0.05,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "baseline",
+      "preset": "evenly spaced",
+      "alpha": 0.05,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "baseline",
+      "preset": "evenly spaced",
+      "alpha": 0.1,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "baseline",
+      "preset": "evenly spaced",
+      "alpha": 0.1,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "baseline",
+      "preset": "near one",
+      "alpha": 0.05,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "baseline",
+      "preset": "near one",
+      "alpha": 0.05,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "baseline",
+      "preset": "near one",
+      "alpha": 0.1,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "baseline",
+      "preset": "near one",
+      "alpha": 0.1,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "neutral_matched",
+      "preset": "near zero",
+      "alpha": 0.05,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "neutral_matched",
+      "preset": "near zero",
+      "alpha": 0.05,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "neutral_matched",
+      "preset": "near zero",
+      "alpha": 0.1,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "neutral_matched",
+      "preset": "near zero",
+      "alpha": 0.1,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "neutral_matched",
+      "preset": "evenly spaced",
+      "alpha": 0.05,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "neutral_matched",
+      "preset": "evenly spaced",
+      "alpha": 0.05,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "neutral_matched",
+      "preset": "evenly spaced",
+      "alpha": 0.1,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "neutral_matched",
+      "preset": "evenly spaced",
+      "alpha": 0.1,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "neutral_matched",
+      "preset": "near one",
+      "alpha": 0.05,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "neutral_matched",
+      "preset": "near one",
+      "alpha": 0.05,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "neutral_matched",
+      "preset": "near one",
+      "alpha": 0.1,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "neutral_matched",
+      "preset": "near one",
+      "alpha": 0.1,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "ratematched",
+      "preset": "near zero",
+      "alpha": 0.05,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "ratematched",
+      "preset": "near zero",
+      "alpha": 0.05,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "ratematched",
+      "preset": "near zero",
+      "alpha": 0.1,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "ratematched",
+      "preset": "near zero",
+      "alpha": 0.1,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "ratematched",
+      "preset": "evenly spaced",
+      "alpha": 0.05,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "ratematched",
+      "preset": "evenly spaced",
+      "alpha": 0.05,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "ratematched",
+      "preset": "evenly spaced",
+      "alpha": 0.1,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "ratematched",
+      "preset": "evenly spaced",
+      "alpha": 0.1,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "ratematched",
+      "preset": "near one",
+      "alpha": 0.05,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "ratematched",
+      "preset": "near one",
+      "alpha": 0.05,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "ratematched",
+      "preset": "near one",
+      "alpha": 0.1,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac1",
+      "comparator": "ratematched",
+      "preset": "near one",
+      "alpha": 0.1,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 >=20% faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac2",
+      "comparator": "baseline",
+      "preset": "near zero",
+      "alpha": 0.05,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac2",
+      "comparator": "baseline",
+      "preset": "evenly spaced",
+      "alpha": 0.05,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac2",
+      "comparator": "baseline",
+      "preset": "near one",
+      "alpha": 0.05,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac2",
+      "comparator": "baseline",
+      "preset": "near zero",
+      "alpha": 0.05,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac2",
+      "comparator": "baseline",
+      "preset": "evenly spaced",
+      "alpha": 0.05,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac2",
+      "comparator": "baseline",
+      "preset": "near one",
+      "alpha": 0.05,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac2",
+      "comparator": "baseline",
+      "preset": "near zero",
+      "alpha": 0.1,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac2",
+      "comparator": "baseline",
+      "preset": "evenly spaced",
+      "alpha": 0.1,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac2",
+      "comparator": "baseline",
+      "preset": "near one",
+      "alpha": 0.1,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "t90 faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac2",
+      "comparator": "baseline",
+      "preset": "near zero",
+      "alpha": 0.1,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac2",
+      "comparator": "baseline",
+      "preset": "evenly spaced",
+      "alpha": 0.1,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac2",
+      "comparator": "baseline",
+      "preset": "near one",
+      "alpha": 0.1,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "t90 faster & dF_lock<=+0.03"
+    },
+    {
+      "idea": "ac2",
+      "comparator": "baseline (ratio near zero / near one)",
+      "preset": "near zero vs near one",
+      "alpha": 0.05,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "smaller t90 ratio & dF_lock<=+0.03 in all envs"
+    },
+    {
+      "idea": "ac2",
+      "comparator": "baseline (ratio near zero / near one)",
+      "preset": "near zero vs near one",
+      "alpha": 0.05,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "smaller t90 ratio & dF_lock<=+0.03 in all envs"
+    },
+    {
+      "idea": "ac2",
+      "comparator": "baseline (ratio near zero / near one)",
+      "preset": "near zero vs near one",
+      "alpha": 0.1,
+      "beta": 0.05,
+      "p_raw": 0.0,
+      "criterion": "smaller t90 ratio & dF_lock<=+0.03 in all envs"
+    },
+    {
+      "idea": "ac2",
+      "comparator": "baseline (ratio near zero / near one)",
+      "preset": "near zero vs near one",
+      "alpha": 0.1,
+      "beta": 0.2,
+      "p_raw": 0.0,
+      "criterion": "smaller t90 ratio & dF_lock<=+0.03 in all envs"
+    }
+  ]
+}

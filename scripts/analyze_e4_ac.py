@@ -131,6 +131,8 @@ def compare(idea: dict, other: dict, n_boot: int) -> dict:
     t90["p_faster20"] = p_below(t90["mean"], t90["se"], T90_TARGET)
     t90["p_not_20"] = p_above(t90["mean"], t90["se"], T90_TARGET)
     t90["p_faster"] = p_below(t90["mean"], t90["se"], 0.0)
+    lock["f_ok_idea"] = float(idea["f_ok"].mean())
+    lock["f_ok_other"] = float(other["f_ok"].mean())
     lock["f_idea"] = float(idea["f_lock"].mean())
     lock["f_other"] = float(other["f_lock"].mean())
     lock["p_noninf"] = p_below(lock["mean"], lock["se"], LOCK_MARGIN)
@@ -202,6 +204,18 @@ def h5_rows(cells: dict, n_boot: int) -> tuple[list[dict], list[dict]]:
             / cells[("baseline", "near one", alpha, beta)]["t90"].mean()
         )
         stats["p_smaller"] = p_below(stats["mean"], stats["se"], 0.0)
+        # Intended reading of H5(i): is the *size* of the gap smaller?
+        stats["gap_mcl"] = float(gaps["ac2"].mean())
+        stats["gap_cl"] = float(gaps["baseline"].mean())
+        stats["abs_gap_diff"] = abs(stats["gap_mcl"]) - abs(stats["gap_cl"])
+        picks = np.random.default_rng(0).integers(
+            0, len(diff), size=(n_boot, len(diff))
+        )
+        boot = np.abs(gaps["ac2"][picks].mean(1)) - np.abs(
+            gaps["baseline"][picks].mean(1)
+        )
+        stats["abs_gap_ci"] = [float(x) for x in np.quantile(boot, [0.025, 0.975])]
+        stats["p_abs_gap_smaller"] = float((boot >= 0).mean())
         envs = [r for r in per_env if (r["alpha"], r["beta"]) == (alpha, beta)]
         stats["p_noninf_all_envs"] = max(r["f_lock"]["p_noninf"] for r in envs)
         stats["p_cell"] = max(stats["p_smaller"], stats["p_noninf_all_envs"])
@@ -292,6 +306,15 @@ def overall(verdicts: dict[str, str]) -> str:
     return "MIXED"
 
 
+def gap_verdict(ratio: list[dict]) -> str:
+    """Intended reading of H5(i): the near-zero/near-one gap must shrink."""
+    if all(r["abs_gap_ci"][1] < 0 for r in ratio):
+        return "SUPPORTED"
+    if all(r["abs_gap_ci"][0] > 0 for r in ratio):
+        return "REJECTED (gap larger than CL in every cell)"
+    return "MIXED"
+
+
 def fmt_rel(t90: dict) -> str:
     """Format the relative t90 change with its CI."""
     low, high = t90["rel_ci"]
@@ -331,20 +354,24 @@ def render(out: dict) -> str:
         lines.append("")
     h5 = out["h5"]
     lines += [
-        f"## Ac2 vs CL (H5): {h5['verdict']}",
+        f"## Ac2 vs CL (H5): literal rule {h5['verdict']}; intended reading "
+        f"(smaller gap): {h5['verdict_intended_gap']}",
         "",
         "### (i) t90(near zero)/t90(near one)",
         "",
         "| a | b | ratio MCL | ratio CL | dlog-gap (MCL-CL) [CI] | p_smaller "
-        "| p_cell raw | Holm | status |",
-        "|---|---|---|---|---|---|---|---|---|",
+        "| p_cell raw | Holm | status (literal rule) "
+        "| abs-gap diff [CI] (intended reading) |",
+        "|---|---|---|---|---|---|---|---|---|---|",
     ]
     for r in h5["ratio"]:
         lines.append(
             f"| {r['alpha']} | {r['beta']} | {r['ratio_mcl']:.2f} "
             f"| {r['ratio_cl']:.2f} | {r['mean']:+.3f} "
             f"[{r['ci_low']:+.3f}, {r['ci_high']:+.3f}] | {r['p_smaller']:.2g} "
-            f"| {r['p_cell']:.2g} | {r['p_cell_holm']:.2g} | {r['status']} |"
+            f"| {r['p_cell']:.2g} | {r['p_cell_holm']:.2g} | {r['status']} "
+            f"| {r['abs_gap_diff']:+.3f} [{r['abs_gap_ci'][0]:+.3f}, "
+            f"{r['abs_gap_ci'][1]:+.3f}] |"
         )
     lines += [
         "",
@@ -442,8 +469,11 @@ def main() -> None:
                 ),
             }
         ),
+        "verdict_literal": None,
+        "verdict_intended_gap": gap_verdict(ratio),
         "family_sizes": {"ratio": len(ratio), "per_env": len(per_env)},
     }
+    out["h5"]["verdict_literal"] = out["h5"]["verdict"]
     out["exploratory"] = exploratory_rows(cells, args.n_boot)
     out["holm_ready"] = [
         {
