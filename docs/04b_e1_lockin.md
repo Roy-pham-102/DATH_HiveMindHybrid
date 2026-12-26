@@ -42,3 +42,29 @@ Fit logit(F_lock) ~ a + b·α + c·gap: b = +14.7 [14.6, 14.8], c = +0.21 [0.10,
   α=0.01 (T=15000) và 0.005 (T=30000), hoặc kéo dài τ cho α=0.02. Ước tính vài phút CPU.
 - Nên dùng α ∈ {0.05, 0.1, 0.2} làm trục chính cho E2 vì chúng đã hội tụ ở τ=150;
   α=0.02 cần T dài hơn hoặc phải báo cáo kèm F_undecided.
+
+## Bổ sung E1b — α nhỏ và kiểm hội tụ (gap=0.1, β=0)
+
+Config `configs/experiments/e1b_small_alpha.yaml`; kết quả `results/e1b_small_alpha/`.
+
+| α | τ=αT | F_lock [CI] | F_ok | F_undecided |
+|---|---|---|---|---|
+| 0.005 | 150 | 0.000 [0.000, 0.000] | 0.845 | 0.155 |
+| 0.01  | 150 | 0.014 [0.013, 0.015] | 0.841 | 0.145 |
+| 0.01  | 300 | 0.016 [0.014, 0.017] | 0.980 | 0.004 |
+| 0.02  | 150 | 0.104 | 0.796 | 0.100 |
+| 0.02  | 300 | 0.117 [0.114, 0.120] | 0.879 | 0.005 |
+
+Đọc kết quả:
+- **Khi đã hội tụ (undecided ≤ 0.5%), lock-in giảm rất nhanh theo α:**
+  0.71 (α=0.2) → 0.58 → 0.385 → 0.117 (0.02) → 0.016 (0.01). Phù hợp hướng
+  Börgers–Sarin (F_lock → 0 khi α → 0) và xác nhận ý 4 ở trên: 0.104 ở α=0.02
+  quả là cận dưới (hội tụ cho 0.117, tăng khoảng 1 điểm phần trăm).
+- **α=0.005 chưa hội tụ ở τ=150** (15.5% undecided), nên F_lock=0.000 chỉ nói
+  "chưa có lock-in *tại thời điểm này*", không phải giá trị cuối. Không dùng
+  ô này làm bằng chứng cho F_lock → 0; cần τ lớn hơn (T≥60000, ~5 phút) nếu muốn.
+- Với α=0.01, t90 ≈ 9175 bước: thời gian học tăng ~1/α, đúng đánh đổi tốc độ
+  ↔ lock-in mà coupling (E2) được kỳ vọng phá vỡ.
+- **Hệ quả cho E2:** dùng α ∈ {0.02, 0.05, 0.1, 0.2} với τ=300 cho α=0.02
+  (hoặc báo cáo F_undecided kèm theo); dải F_lock từ ~0.12 đến ~0.71 đủ rộng
+  để suy B_eff.
