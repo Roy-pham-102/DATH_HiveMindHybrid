@@ -36,6 +36,32 @@ class SuccessCoupling(CouplingRule):
         return rewards.gather(1, partners)
 
 
+@COUPLINGS.register("neutral_matched")
+class NeutralMatchedCoupling(CouplingRule):
+    """Rate-matched control: copy with the population-mean reward of this step.
+
+    The expected copy rate equals that of ``success`` but does not depend on
+    the partner, so any selection by partner quality is removed (H3).
+    """
+
+    def copy_probability(
+        self, rewards: torch.Tensor, partners: torch.Tensor
+    ) -> torch.Tensor:
+        """Return the per-run mean reward, broadcast to ``(R, N)``."""
+        return rewards.mean(dim=1, keepdim=True).expand_as(rewards)
+
+
+@COUPLINGS.register("anti")
+class AntiCoupling(CouplingRule):
+    """Reversed control: copy with probability 1 - partner reward."""
+
+    def copy_probability(
+        self, rewards: torch.Tensor, partners: torch.Tensor
+    ) -> torch.Tensor:
+        """Return ``1 - r_partner`` (rewards live in [0, 1])."""
+        return 1.0 - rewards.gather(1, partners)
+
+
 @PARTNER_SAMPLERS.register("complete")
 class CompletePartners(PartnerSampler):
     """Uniform partner among the other N - 1 agents (no N x N matrix)."""

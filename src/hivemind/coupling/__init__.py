@@ -9,8 +9,10 @@ from hivemind.coupling.base import (
     Schedule,
 )
 from hivemind.coupling.rules import (
+    AntiCoupling,
     CompletePartners,
     ConstantSchedule,
+    NeutralMatchedCoupling,
     NoCoupling,
     SuccessCoupling,
 )
@@ -24,6 +26,8 @@ __all__ = [
     "Schedule",
     "CompletePartners",
     "ConstantSchedule",
+    "NeutralMatchedCoupling",
+    "AntiCoupling",
     "NoCoupling",
     "SuccessCoupling",
 ]

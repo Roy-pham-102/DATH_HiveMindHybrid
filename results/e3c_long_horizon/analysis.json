@@ -1,0 +1,239 @@
+{
+  "margins": {
+    "f_lock": 0.05,
+    "log_t90": 0.15
+  },
+  "rows": [
+    {
+      "comparator": "neutral_matched",
+      "preset": "near one",
+      "alpha": 0.1,
+      "beta": 0.05,
+      "f_lock_success": 0.0,
+      "f_lock_other": 0.0,
+      "f_lock": {
+        "mean": 0.0,
+        "se": 1e-12,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_tost": 0.0,
+        "p_beyond": 1.0,
+        "p_tost_holm": 0.0,
+        "p_beyond_holm": 1.0,
+        "status": "equivalent"
+      },
+      "d_f_ok": {
+        "mean": 0.0002000001072883606,
+        "ci_low": 0.0,
+        "ci_high": 0.0006000003218650817
+      },
+      "censored_success": 0.0,
+      "censored_other": 0.0,
+      "n_both_uncensored": 200,
+      "t90_evaluable": true,
+      "log_t90": {
+        "mean": -0.046048306541839557,
+        "se": 0.005111302369786307,
+        "ci_low": -0.05617823507996792,
+        "ci_high": -0.03653081191654788,
+        "p_tost": 0.0,
+        "p_beyond": 1.0,
+        "p_tost_holm": 0.0,
+        "p_beyond_holm": 1.0,
+        "status": "equivalent"
+      },
+      "log_t90_uncensored_only": {
+        "mean": -0.046048306541839557,
+        "se": 0.005111302369786307,
+        "ci_low": -0.05617823507996792,
+        "ci_high": -0.03653081191654788,
+        "p_tost": 0.0,
+        "p_beyond": 1.0
+      }
+    },
+    {
+      "comparator": "neutral_matched",
+      "preset": "near one",
+      "alpha": 0.1,
+      "beta": 0.2,
+      "f_lock_success": 0.0,
+      "f_lock_other": 0.0,
+      "f_lock": {
+        "mean": 0.0,
+        "se": 1e-12,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_tost": 0.0,
+        "p_beyond": 1.0,
+        "p_tost_holm": 0.0,
+        "p_beyond_holm": 1.0,
+        "status": "equivalent"
+      },
+      "d_f_ok": {
+        "mean": 0.0008249998092651368,
+        "ci_low": -0.0004000002145767212,
+        "ci_high": 0.0024749997258186342
+      },
+      "censored_success": 0.0,
+      "censored_other": 0.0,
+      "n_both_uncensored": 200,
+      "t90_evaluable": true,
+      "log_t90": {
+        "mean": -0.04732316581237446,
+        "se": 0.0056354505760664066,
+        "ci_low": -0.05844015401192516,
+        "ci_high": -0.0367664739216532,
+        "p_tost": 0.0,
+        "p_beyond": 1.0,
+        "p_tost_holm": 0.0,
+        "p_beyond_holm": 1.0,
+        "status": "equivalent"
+      },
+      "log_t90_uncensored_only": {
+        "mean": -0.04732316581237446,
+        "se": 0.0056354505760664066,
+        "ci_low": -0.05844015401192516,
+        "ci_high": -0.0367664739216532,
+        "p_tost": 0.0,
+        "p_beyond": 1.0
+      }
+    },
+    {
+      "comparator": "anti",
+      "preset": "near one",
+      "alpha": 0.1,
+      "beta": 0.05,
+      "f_lock_success": 0.0,
+      "f_lock_other": 0.0001749999960884452,
+      "f_lock": {
+        "mean": -0.0001749999960884452,
+        "se": 7.415774816872074e-05,
+        "ci_low": -0.00032499999273568394,
+        "ci_high": -4.999999888241291e-05,
+        "p_tost": 0.0,
+        "p_beyond": 1.0,
+        "p_tost_holm": 0.0,
+        "p_beyond_holm": 1.0,
+        "status": "equivalent"
+      },
+      "d_f_ok": {
+        "mean": 0.10754999816417694,
+        "ci_low": 0.09302312305569649,
+        "ci_high": 0.1234774981290102
+      },
+      "censored_success": 0.0,
+      "censored_other": 0.005,
+      "n_both_uncensored": 199,
+      "t90_evaluable": true,
+      "log_t90": {
+        "mean": -0.8650076534295844,
+        "se": 0.015809838408797728,
+        "ci_low": -0.8959282566795148,
+        "ci_high": -0.8331913890060214,
+        "p_tost": 1.0,
+        "p_beyond": 0.0,
+        "p_tost_holm": 1.0,
+        "p_beyond_holm": 0.0,
+        "status": "beyond margin"
+      },
+      "log_t90_uncensored_only": {
+        "mean": -0.8629798107290075,
+        "se": 0.01575823800891036,
+        "ci_low": -0.8934514083537388,
+        "ci_high": -0.8332978089192068,
+        "p_tost": 1.0,
+        "p_beyond": 0.0
+      }
+    },
+    {
+      "comparator": "anti",
+      "preset": "near one",
+      "alpha": 0.1,
+      "beta": 0.2,
+      "f_lock_success": 0.0,
+      "f_lock_other": 0.0,
+      "f_lock": {
+        "mean": 0.0,
+        "se": 1e-12,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_tost": 0.0,
+        "p_beyond": 1.0,
+        "p_tost_holm": 0.0,
+        "p_beyond_holm": 1.0,
+        "status": "equivalent"
+      },
+      "d_f_ok": {
+        "mean": 0.08020000025629997,
+        "ci_low": 0.06159812485426664,
+        "ci_high": 0.10045312648639082
+      },
+      "censored_success": 0.0,
+      "censored_other": 0.0,
+      "n_both_uncensored": 200,
+      "t90_evaluable": true,
+      "log_t90": {
+        "mean": -0.6764483846711242,
+        "se": 0.01849767359970455,
+        "ci_low": -0.7127097595716974,
+        "ci_high": -0.64072856010429,
+        "p_tost": 1.0,
+        "p_beyond": 0.0,
+        "p_tost_holm": 1.0,
+        "p_beyond_holm": 0.0,
+        "status": "beyond margin"
+      },
+      "log_t90_uncensored_only": {
+        "mean": -0.6764483846711242,
+        "se": 0.01849767359970455,
+        "ci_low": -0.7127097595716974,
+        "ci_high": -0.64072856010429,
+        "p_tost": 1.0,
+        "p_beyond": 0.0
+      }
+    }
+  ],
+  "verdicts": {
+    "neutral_matched": {
+      "verdict": "H3 SUPPORTED",
+      "beyond_margin": [],
+      "statuses": {
+        "f_lock": [
+          "equivalent",
+          "equivalent"
+        ],
+        "log_t90": [
+          "equivalent",
+          "equivalent"
+        ]
+      }
+    },
+    "anti": {
+      "verdict": "DIFFERS",
+      "beyond_margin": [
+        {
+          "preset": "near one",
+          "alpha": 0.1,
+          "beta": 0.05,
+          "metric": "log_t90"
+        },
+        {
+          "preset": "near one",
+          "alpha": 0.1,
+          "beta": 0.2,
+          "metric": "log_t90"
+        }
+      ],
+      "statuses": {
+        "f_lock": [
+          "equivalent",
+          "equivalent"
+        ],
+        "log_t90": [
+          "beyond margin",
+          "beyond margin"
+        ]
+      }
+    }
+  }
+}
