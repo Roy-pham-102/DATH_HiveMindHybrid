@@ -1,6 +1,6 @@
 exp_id: e4_hu
 description: 'EXPLORATORY, outside the plan: Hu2 with eps=1e-2 and relaxed theta=0.9 (eps=1e-2
-  caps p_opt at 0.91 < 0.98; baselines use the same theta=0.9) (alpha=0.1 only) and Hu2 with
+  caps p_opt at 0.91 < 0.98; baselines use the same theta=0.9; alpha=0.1 only) and Hu2 with
   eps in {1e-5, 1e-6} in the small-beta set.'
 base:
   env:
