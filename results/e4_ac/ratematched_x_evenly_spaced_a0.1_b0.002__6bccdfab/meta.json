@@ -1,0 +1,11 @@
+{
+  "git_sha": "06f72a8144a287fc27c8244e4fbc52ef1c38adb7",
+  "git_dirty": true,
+  "python": "3.12.3",
+  "torch": "2.7.0+cu126",
+  "numpy": "2.5.5",
+  "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "device": "cpu",
+  "wall_seconds": 10.72,
+  "finished_at": "2026-12-26 15:39:22"
+}

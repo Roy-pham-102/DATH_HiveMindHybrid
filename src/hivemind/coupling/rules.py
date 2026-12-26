@@ -171,3 +171,25 @@ class FermiEMACoupling(CouplingRule):
             self.values = rewards.clone()
         else:
             self.values = (1.0 - self.eta) * self.values + self.eta * rewards
+
+
+@COUPLINGS.register("constant_rate")
+class ConstantRateCoupling(CouplingRule):
+    """Rate-matched control for Ac1: copy with a fixed probability ``p``.
+
+    Independent of rewards and of the partner, so it reproduces the copy
+    *rate* of a Fermi rule (about 0.5 at every reward level) while removing
+    any selection by partner quality. ``p = 0.5`` equals Fermi with ``s = 0``.
+    """
+
+    def __init__(self, p: float = 0.5) -> None:
+        """Set the copy probability ``p`` in [0, 1]."""
+        if not 0.0 <= p <= 1.0:
+            raise ValueError("p must be in [0, 1]")
+        self.p = float(p)
+
+    def copy_probability(
+        self, rewards: torch.Tensor, partners: torch.Tensor
+    ) -> torch.Tensor:
+        """Return a constant ``p`` of shape ``(R, N)``."""
+        return torch.full_like(rewards, self.p)
