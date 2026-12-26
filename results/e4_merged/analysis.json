@@ -1,0 +1,74 @@
+[
+  {
+    "idea": "ac1",
+    "env": "near zero",
+    "p_raw": 0.0,
+    "p_holm": 0.0
+  },
+  {
+    "idea": "ac1",
+    "env": "evenly spaced",
+    "p_raw": 0.0,
+    "p_holm": 0.0
+  },
+  {
+    "idea": "ac1",
+    "env": "near one",
+    "p_raw": 0.0,
+    "p_holm": 0.0
+  },
+  {
+    "idea": "ac2",
+    "env": "near zero",
+    "p_raw": 0.0,
+    "p_holm": 0.0
+  },
+  {
+    "idea": "ac2",
+    "env": "evenly spaced",
+    "p_raw": 0.0,
+    "p_holm": 0.0
+  },
+  {
+    "idea": "ac2",
+    "env": "near one",
+    "p_raw": 0.0,
+    "p_holm": 0.0
+  },
+  {
+    "idea": "hu1",
+    "env": "near zero",
+    "p_raw": 0.5,
+    "p_holm": 1.0
+  },
+  {
+    "idea": "hu1",
+    "env": "evenly spaced",
+    "p_raw": 0.5,
+    "p_holm": 1.0
+  },
+  {
+    "idea": "hu1",
+    "env": "near one",
+    "p_raw": 0.5,
+    "p_holm": 1.0
+  },
+  {
+    "idea": "hu2",
+    "env": "near zero",
+    "p_raw": 1.0,
+    "p_holm": 1.0
+  },
+  {
+    "idea": "hu2",
+    "env": "evenly spaced",
+    "p_raw": 1.0,
+    "p_holm": 1.0
+  },
+  {
+    "idea": "hu2",
+    "env": "near one",
+    "p_raw": 1.0,
+    "p_holm": 1.0
+  }
+]
