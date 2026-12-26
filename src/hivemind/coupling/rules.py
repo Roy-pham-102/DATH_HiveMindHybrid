@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import math
+
 import torch
 
 from hivemind.coupling.base import (
@@ -80,8 +82,8 @@ class CompletePartners(PartnerSampler):
 class ConstantSchedule(Schedule):
     """A value that never changes."""
 
-    def __init__(self, value: float) -> None:
-        """Store the constant ``value``."""
+    def __init__(self, value: float, horizon: int | None = None) -> None:
+        """Store the constant ``value`` (``horizon`` is accepted and unused)."""
         self._value = float(value)
 
     def __call__(self, step: int) -> float:
@@ -91,3 +93,81 @@ class ConstantSchedule(Schedule):
     def maximum(self) -> float:
         """Return the constant."""
         return self._value
+
+
+@SCHEDULES.register("exp_decay")
+class ExpDecaySchedule(Schedule):
+    """``beta_t = beta0 * exp(-t / tau)`` (Hu1, "agree then release").
+
+    ``tau`` is given either as a fraction of the horizon (``tau_frac``) or in
+    steps (``tau_steps``); exactly one must be set. The maximum is ``beta0``
+    (at t = 0), so ``alpha + beta0 <= 1`` implies ``alpha + beta_t <= 1``.
+    """
+
+    def __init__(
+        self,
+        value: float,
+        horizon: int | None = None,
+        tau_frac: float | None = None,
+        tau_steps: float | None = None,
+    ) -> None:
+        """Resolve ``tau`` from ``tau_frac * horizon`` or ``tau_steps``."""
+        if (tau_frac is None) == (tau_steps is None):
+            raise ValueError("set exactly one of tau_frac and tau_steps")
+        if tau_frac is not None:
+            if horizon is None:
+                raise ValueError("tau_frac needs the horizon (train length)")
+            tau_steps = tau_frac * horizon
+        if tau_steps <= 0:
+            raise ValueError("tau must be positive")
+        self._beta0 = float(value)
+        self.tau = float(tau_steps)
+
+    def __call__(self, step: int) -> float:
+        """Return ``beta0 * exp(-step / tau)``."""
+        return self._beta0 * math.exp(-step / self.tau)
+
+    def maximum(self) -> float:
+        """Return ``beta0``."""
+        return self._beta0
+
+
+@COUPLINGS.register("fermi_ema")
+class FermiEMACoupling(CouplingRule):
+    """Fermi imitation on EMA value estimates (Ac1).
+
+    Each agent keeps ``v_i = (1 - eta) * v_i + eta * r_i`` (EMA of its own
+    reward). Agent ``i`` copies partner ``j`` with probability
+    ``sigmoid(s * (v_j - v_i))``.
+
+    * ``v`` is initialised to the first observed reward (via :meth:`observe`).
+      Before that (step 0) the current rewards stand in for ``v``.
+    * ``copy_probability`` uses ``v`` from *previous* steps; the state is
+      updated afterwards in :meth:`observe` (one-step lag, no self-reference).
+    * ``s = 0`` gives a constant 0.5 (reward-blind coin); ``eta = 1`` gives a
+      pairwise Fermi rule on the previous step's rewards; ``eta -> 0`` freezes
+      ``v`` at the first reward.
+    """
+
+    def __init__(self, eta: float = 0.05, s: float = 10.0) -> None:
+        """Set EMA rate ``eta`` in (0, 1] and selection strength ``s`` >= 0."""
+        if not 0.0 < eta <= 1.0:
+            raise ValueError("eta must be in (0, 1]")
+        if s < 0.0:
+            raise ValueError("s must be >= 0")
+        self.eta, self.s = float(eta), float(s)
+        self.values: torch.Tensor | None = None
+
+    def copy_probability(
+        self, rewards: torch.Tensor, partners: torch.Tensor
+    ) -> torch.Tensor:
+        """Return ``sigmoid(s * (v_partner - v_own))``."""
+        values = rewards if self.values is None else self.values
+        return torch.sigmoid(self.s * (values.gather(1, partners) - values))
+
+    def observe(self, rewards: torch.Tensor) -> None:
+        """Initialise ``v`` with the first rewards, then update the EMA."""
+        if self.values is None:
+            self.values = rewards.clone()
+        else:
+            self.values = (1.0 - self.eta) * self.values + self.eta * rewards

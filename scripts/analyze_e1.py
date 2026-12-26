@@ -1,4 +1,4 @@
-"""Analyse E1 (H1): does lock-in of pure Cross Learning grow with alpha / noise?
+"""Analyse E1 (H1): lock-in of pure Cross Learning vs alpha and noise.
 
 Reads ``results/e1_lockin/*/`` and writes ``results/e1_lockin/analysis.json``
 and ``analysis.md``. Decision rule (pre-registered in the YAML):
@@ -98,7 +98,7 @@ def fit_logit(cells: list[dict], n_boot: int, seed: int = 0) -> dict:
 
 
 def monotone_in_alpha(cells: list[dict]) -> dict[float, bool]:
-    """For each gap, is the mean F_lock non-decreasing in alpha?"""
+    """Return, for each gap, whether mean F_lock is non-decreasing in alpha."""
     result = {}
     for gap in sorted({c["gap"] for c in cells}):
         row = sorted((c for c in cells if c["gap"] == gap), key=lambda c: c["alpha"])
