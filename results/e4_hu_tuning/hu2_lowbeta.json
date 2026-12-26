@@ -1,0 +1,447 @@
+{
+  "meta": {
+    "git_sha": "f828097892a156b350adedc608a364ce41de1866",
+    "git_dirty": true,
+    "python": "3.12.3",
+    "torch": "2.7.0+cu126",
+    "numpy": "2.5.5",
+    "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "device": "cpu",
+    "wall_seconds": 0.0,
+    "finished_at": "2026-12-26 15:00:03"
+  },
+  "cells": [
+    {
+      "idea": "hu2",
+      "alpha": 0.1,
+      "beta": 0.0005,
+      "preset": "near zero",
+      "seeds": [
+        10000,
+        10001
+      ],
+      "runs": 50,
+      "size": 200,
+      "theta": 0.98,
+      "horizon_c": 300.0,
+      "grid": {
+        "constraint.params.eps": [
+          0.0001,
+          0.001
+        ]
+      },
+      "baselines": {
+        "const_beta0.0005": {
+          "f_lock": 0.017799999788403513,
+          "t90": 2067.3500000000004,
+          "t90_censored": 0.0,
+          "regret_auc": 37.70317527770996
+        }
+      },
+      "const_betas": [
+        0.0005
+      ],
+      "best_constant": "const_beta0.0005",
+      "candidates": {
+        "hu2_eps0.0001": {
+          "f_lock": 0.0,
+          "t90": 2959.51,
+          "t90_censored": 0.8400000000000001,
+          "regret_auc": 60.21609119415283
+        },
+        "hu2_eps0.001": {
+          "f_lock": 0.0,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 237.98082260131838
+        }
+      },
+      "chosen": "hu2_eps0.0001",
+      "chosen_beats_reference": false
+    },
+    {
+      "idea": "hu2",
+      "alpha": 0.1,
+      "beta": 0.0005,
+      "preset": "evenly spaced",
+      "seeds": [
+        10000,
+        10001
+      ],
+      "runs": 50,
+      "size": 200,
+      "theta": 0.98,
+      "horizon_c": 300.0,
+      "grid": {
+        "constraint.params.eps": [
+          0.0001,
+          0.001
+        ]
+      },
+      "baselines": {
+        "const_beta0.0005": {
+          "f_lock": 0.1249500000104308,
+          "t90": 2997.2200000000003,
+          "t90_censored": 0.98,
+          "regret_auc": 70.85870429992676
+        }
+      },
+      "const_betas": [
+        0.0005
+      ],
+      "best_constant": "const_beta0.0005",
+      "candidates": {
+        "hu2_eps0.0001": {
+          "f_lock": 0.03144999998621642,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 89.1466497039795
+        },
+        "hu2_eps0.001": {
+          "f_lock": 0.0,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 254.639093170166
+        }
+      },
+      "chosen": "hu2_eps0.0001",
+      "chosen_beats_reference": false
+    },
+    {
+      "idea": "hu2",
+      "alpha": 0.1,
+      "beta": 0.0005,
+      "preset": "near one",
+      "seeds": [
+        10000,
+        10001
+      ],
+      "runs": 50,
+      "size": 200,
+      "theta": 0.98,
+      "horizon_c": 300.0,
+      "grid": {
+        "constraint.params.eps": [
+          0.0001,
+          0.001
+        ]
+      },
+      "baselines": {
+        "const_beta0.0005": {
+          "f_lock": 0.19769999988377093,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 95.97037322998047
+        }
+      },
+      "const_betas": [
+        0.0005
+      ],
+      "best_constant": "const_beta0.0005",
+      "candidates": {
+        "hu2_eps0.0001": {
+          "f_lock": 0.09774999991059302,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 113.4930355834961
+        },
+        "hu2_eps0.001": {
+          "f_lock": 0.0,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 268.86561950683597
+        }
+      },
+      "chosen": "hu2_eps0.0001",
+      "chosen_beats_reference": false
+    },
+    {
+      "idea": "hu2",
+      "alpha": 0.1,
+      "beta": 0.001,
+      "preset": "near zero",
+      "seeds": [
+        10000,
+        10001
+      ],
+      "runs": 50,
+      "size": 200,
+      "theta": 0.98,
+      "horizon_c": 300.0,
+      "grid": {
+        "constraint.params.eps": [
+          0.0001,
+          0.001
+        ]
+      },
+      "baselines": {
+        "const_beta0.001": {
+          "f_lock": 0.0018499999586492778,
+          "t90": 1489.33,
+          "t90_censored": 0.0,
+          "regret_auc": 33.423015174865725
+        }
+      },
+      "const_betas": [
+        0.001
+      ],
+      "best_constant": "const_beta0.001",
+      "candidates": {
+        "hu2_eps0.0001": {
+          "f_lock": 0.0,
+          "t90": 2713.24,
+          "t90_censored": 0.35,
+          "regret_auc": 57.796016464233404
+        },
+        "hu2_eps0.001": {
+          "f_lock": 0.0,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 237.77676376342774
+        }
+      },
+      "chosen": "hu2_eps0.0001",
+      "chosen_beats_reference": false
+    },
+    {
+      "idea": "hu2",
+      "alpha": 0.1,
+      "beta": 0.001,
+      "preset": "evenly spaced",
+      "seeds": [
+        10000,
+        10001
+      ],
+      "runs": 50,
+      "size": 200,
+      "theta": 0.98,
+      "horizon_c": 300.0,
+      "grid": {
+        "constraint.params.eps": [
+          0.0001,
+          0.001
+        ]
+      },
+      "baselines": {
+        "const_beta0.001": {
+          "f_lock": 0.026899999864399435,
+          "t90": 2582.62,
+          "t90_censored": 0.18,
+          "regret_auc": 54.34182933807374
+        }
+      },
+      "const_betas": [
+        0.001
+      ],
+      "best_constant": "const_beta0.001",
+      "candidates": {
+        "hu2_eps0.0001": {
+          "f_lock": 0.00029999999329447744,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 79.22291702270508
+        },
+        "hu2_eps0.001": {
+          "f_lock": 0.0,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 253.6788603210449
+        }
+      },
+      "chosen": "hu2_eps0.0001",
+      "chosen_beats_reference": false
+    },
+    {
+      "idea": "hu2",
+      "alpha": 0.1,
+      "beta": 0.001,
+      "preset": "near one",
+      "seeds": [
+        10000,
+        10001
+      ],
+      "runs": 50,
+      "size": 200,
+      "theta": 0.98,
+      "horizon_c": 300.0,
+      "grid": {
+        "constraint.params.eps": [
+          0.0001,
+          0.001
+        ]
+      },
+      "baselines": {
+        "const_beta0.001": {
+          "f_lock": 0.0560500000603497,
+          "t90": 2880.29,
+          "t90_censored": 0.62,
+          "regret_auc": 70.151911277771
+        }
+      },
+      "const_betas": [
+        0.001
+      ],
+      "best_constant": "const_beta0.001",
+      "candidates": {
+        "hu2_eps0.0001": {
+          "f_lock": 0.02434999988414347,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 97.03690429687501
+        },
+        "hu2_eps0.001": {
+          "f_lock": 0.0,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 267.25110778808596
+        }
+      },
+      "chosen": "hu2_eps0.0001",
+      "chosen_beats_reference": false
+    },
+    {
+      "idea": "hu2",
+      "alpha": 0.1,
+      "beta": 0.002,
+      "preset": "near zero",
+      "seeds": [
+        10000,
+        10001
+      ],
+      "runs": 50,
+      "size": 200,
+      "theta": 0.98,
+      "horizon_c": 300.0,
+      "grid": {
+        "constraint.params.eps": [
+          0.0001,
+          0.001
+        ]
+      },
+      "baselines": {
+        "const_beta0.002": {
+          "f_lock": 0.0,
+          "t90": 1159.47,
+          "t90_censored": 0.0,
+          "regret_auc": 30.05452905654907
+        }
+      },
+      "const_betas": [
+        0.002
+      ],
+      "best_constant": "const_beta0.002",
+      "candidates": {
+        "hu2_eps0.0001": {
+          "f_lock": 0.0,
+          "t90": 2160.92,
+          "t90_censored": 0.04,
+          "regret_auc": 55.29294773101807
+        },
+        "hu2_eps0.001": {
+          "f_lock": 0.0,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 237.3605842590332
+        }
+      },
+      "chosen": "hu2_eps0.0001",
+      "chosen_beats_reference": false
+    },
+    {
+      "idea": "hu2",
+      "alpha": 0.1,
+      "beta": 0.002,
+      "preset": "evenly spaced",
+      "seeds": [
+        10000,
+        10001
+      ],
+      "runs": 50,
+      "size": 200,
+      "theta": 0.98,
+      "horizon_c": 300.0,
+      "grid": {
+        "constraint.params.eps": [
+          0.0001,
+          0.001
+        ]
+      },
+      "baselines": {
+        "const_beta0.002": {
+          "f_lock": 0.0005999999865889549,
+          "t90": 1688.98,
+          "t90_censored": 0.01,
+          "regret_auc": 42.26029552459717
+        }
+      },
+      "const_betas": [
+        0.002
+      ],
+      "best_constant": "const_beta0.002",
+      "candidates": {
+        "hu2_eps0.0001": {
+          "f_lock": 0.0,
+          "t90": 2971.4700000000003,
+          "t90_censored": 0.9299999999999999,
+          "regret_auc": 69.54037940979003
+        },
+        "hu2_eps0.001": {
+          "f_lock": 0.0,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 251.93035324096678
+        }
+      },
+      "chosen": "hu2_eps0.0001",
+      "chosen_beats_reference": false
+    },
+    {
+      "idea": "hu2",
+      "alpha": 0.1,
+      "beta": 0.002,
+      "preset": "near one",
+      "seeds": [
+        10000,
+        10001
+      ],
+      "runs": 50,
+      "size": 200,
+      "theta": 0.98,
+      "horizon_c": 300.0,
+      "grid": {
+        "constraint.params.eps": [
+          0.0001,
+          0.001
+        ]
+      },
+      "baselines": {
+        "const_beta0.002": {
+          "f_lock": 0.0029499999340623618,
+          "t90": 1983.03,
+          "t90_censored": 0.0,
+          "regret_auc": 51.08144630432129
+        }
+      },
+      "const_betas": [
+        0.002
+      ],
+      "best_constant": "const_beta0.002",
+      "candidates": {
+        "hu2_eps0.0001": {
+          "f_lock": 0.0,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 81.08576118469239
+        },
+        "hu2_eps0.001": {
+          "f_lock": 0.0,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 264.3359652709961
+        }
+      },
+      "chosen": "hu2_eps0.0001",
+      "chosen_beats_reference": false
+    }
+  ]
+}

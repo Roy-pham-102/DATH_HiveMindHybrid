@@ -33,6 +33,8 @@ GRIDS: dict[str, dict[str, list[Any]]] = {
     # is a separate EXPLORATORY idea ("hu2x") evaluated with theta = 0.9.
     "hu2": {"constraint.params.eps": [1e-4, 1e-3]},
     "hu2x": {"constraint.params.eps": [1e-2]},
+    # EXPLORATORY, added after seeing that eps >= 1e-4 stalls t90 (docs/04e2).
+    "hu2s": {"constraint.params.eps": [1e-5, 1e-6]},
     "ac1": {
         "coupling.params.eta": [0.02, 0.05, 0.1, 0.2],
         "coupling.params.s": [3.0, 10.0, 30.0],
@@ -48,6 +50,7 @@ IDEA_BASE: dict[str, dict[str, Any]] = {
     "hu1": {"coupling.schedule": "exp_decay"},
     "hu2": {"constraint.name": "prob_floor"},
     "hu2x": {"constraint.name": "prob_floor"},
+    "hu2s": {"constraint.name": "prob_floor"},
     "ac1": {"coupling.name": "fermi_ema"},
     "ac2": {"rl.name": "mcl"},
 }
@@ -236,6 +239,7 @@ def tune_cell(
         "horizon_c": horizon_c,
         "grid": dict(GRIDS[idea] if grid is None else grid),
         "baselines": baselines,
+        "const_betas": betas,
         "best_constant": best_constant,
         "candidates": candidates,
         "chosen": chosen,
@@ -256,7 +260,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         "--const-betas",
         type=float,
         nargs="+",
-        default=[0.05, 0.2],
+        default=[0.05, 0.2, 0.4],
         help="Hu1 only: constant betas defining 'best constant beta'",
     )
     parser.add_argument(
