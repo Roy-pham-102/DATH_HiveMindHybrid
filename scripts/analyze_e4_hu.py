@@ -166,6 +166,12 @@ def paired_cell(idea: dict, base: dict, n_boot: int) -> dict[str, Any]:
         ),
         "f_reduced_ci": bool(f_stats["ci_high"] < 0.0),
         "t90_over_15pct": bool(t_stats["mean"] > TOL_LOG_T90),
+        # With the idea arm censored at T the difference is a LOWER bound, so a
+        # violation is valid whenever the baseline arm is (almost) uncensored.
+        "t90_slower": bool(
+            t_stats["mean"] > TOL_LOG_T90 and (evaluable or cens_b <= MAX_CENSORED)
+        ),
+        "f_ok_dropped": bool(idea["f_ok"].mean() < base["f_ok"].mean() - 0.05),
     }
 
 
@@ -271,6 +277,8 @@ def aggregate(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
             "any_headroom": any(c["f_lock_base"] >= HEADROOM for c in cells),
             "n_f_reduced_ci": sum(c["f_reduced_ci"] for c in cells),
             "n_t90_over_15pct": sum(c["t90_over_15pct"] for c in cells),
+            "n_t90_slower": sum(c["t90_slower"] for c in cells),
+            "n_f_ok_dropped": sum(c["f_ok_dropped"] for c in cells),
             "n_t90_unevaluable": sum(not c["t90_evaluable"] for c in cells),
         }
         out.append(item)
@@ -310,18 +318,21 @@ def verdicts(rows: list[dict], agg: list[dict]) -> dict[str, Any]:
             )
         else:
             headroom = [c for c in cells if c["f_lock_base"] >= HEADROOM]
-            slower = [c for c in cells if c["t90_over_15pct"] and c["t90_evaluable"]]
+            slower = [c for c in cells if c["t90_slower"]]
+            dropped = [c for c in cells if c["f_ok_dropped"]]
+            reduced = [c for c in headroom if c["f_reduced_ci"]]
+            reasons = [
+                f"t90 > +15% in {len(slower)}/{len(cells)} cells",
+                f"F_lock reduced (CI) in {len(reduced)}/{len(headroom)} cells "
+                "with headroom",
+                f"F_ok dropped by > 5 points in {len(dropped)}/{len(cells)} cells",
+            ]
+            ok = not slower and headroom and len(reduced) == len(headroom)
+            ok = ok and bool(improved)
+            text = ("NOT REJECTED" if ok else "REJECTED") + " (" + "; ".join(reasons)
+            text += ")"
             if not headroom:
-                text = (
-                    "REJECTED by the written rule (baseline F_lock ~ 0 in every "
-                    "cell, so F_lock cannot decrease); not testable here"
-                )
-            elif slower:
-                text = "REJECTED (t90 increases by more than 15% in some cell)"
-            elif all(c["f_reduced_ci"] for c in headroom) and improved:
-                text = "NOT REJECTED (F_lock reduced with t90 within +15%)"
-            else:
-                text = "REJECTED or inconclusive (F_lock not reduced in every cell)"
+                text += "; baseline F_lock ~ 0 everywhere: F_lock cannot decrease"
         out[f"{kind}/{idea}"] = {
             "verdict": text,
             "improved_envs": improved,

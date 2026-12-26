@@ -1,0 +1,32 @@
+env:
+  name: linear
+  preset: evenly spaced
+  n_action: 10
+  gap: 0.1
+population:
+  runs: 200
+  size: 200
+  kind: coupled
+  batch: 1
+rl:
+  name: cl
+  alpha: 0.1
+  params: {}
+coupling:
+  name: success
+  beta: 0.4
+  partners: complete
+  schedule: exp_decay
+  params: {}
+  schedule_params:
+    tau_frac: 0.5
+train:
+  steps: null
+  horizon_c: 150
+  log_every: 100
+constraint:
+  name: none
+  params: {}
+seed: 0
+theta: 0.98
+device: cpu
