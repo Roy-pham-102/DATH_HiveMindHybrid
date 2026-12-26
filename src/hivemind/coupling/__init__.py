@@ -11,6 +11,7 @@ from hivemind.coupling.base import (
 from hivemind.coupling.rules import (
     AntiCoupling,
     CompletePartners,
+    ConstantRateCoupling,
     ConstantSchedule,
     ExpDecaySchedule,
     FermiEMACoupling,
@@ -27,6 +28,7 @@ __all__ = [
     "PartnerSampler",
     "Schedule",
     "CompletePartners",
+    "ConstantRateCoupling",
     "ConstantSchedule",
     "NeutralMatchedCoupling",
     "AntiCoupling",
