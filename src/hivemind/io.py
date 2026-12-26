@@ -46,8 +46,15 @@ def _git_state() -> tuple[str, bool | None]:
         ).stdout.strip()
 
     try:
+        top = Path(git("rev-parse", "--show-toplevel"))
         sha = git("rev-parse", "HEAD")
-        changes = git("status", "--porcelain", "--", ":!results", ":!runs")
+        changes = subprocess.run(
+            ["git", "status", "--porcelain", "--", ":!results", ":!runs"],
+            capture_output=True,
+            text=True,
+            check=True,
+            cwd=top,
+        ).stdout.strip()
     except (OSError, subprocess.CalledProcessError):
         return "unknown", None
     return sha, bool(changes)
