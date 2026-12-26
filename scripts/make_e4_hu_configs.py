@@ -149,11 +149,11 @@ def main() -> None:
             "headroom (alpha=0.1, horizon_c=300). Includes its own baselines.",
         ),
         "e4_hu_explore": (
-            ["hu2x.json", "hu2x_lowbeta.json", "hu2s.json", "hu2s_lowbeta.json"],
+            ["hu2x.json", "hu2x_lowbeta.json", "hu2s_lowbeta.json"],
             True,
             "EXPLORATORY, outside the plan: Hu2 with eps=1e-2 and relaxed "
             "theta=0.9 (eps=1e-2 caps p_opt at 0.91 < 0.98; baselines use the "
-            "same theta=0.9) and Hu2 with eps in {1e-5, 1e-6} (theta=0.98).",
+            "same theta=0.9) (alpha=0.1 only) and Hu2 with eps in {1e-5, 1e-6} in the small-beta set.",
         ),
     }
     for stem, (files, baselines, description) in plan.items():
@@ -161,7 +161,10 @@ def main() -> None:
         for file in files:
             path = args.tuning / file
             if path.exists():
-                spec = build_file(json.loads(path.read_text()), baselines, description)
+                tuning = json.loads(path.read_text())
+                if stem == "e4_hu_explore":  # budget: alpha = 0.1 only
+                    tuning["cells"] = [c for c in tuning["cells"] if c["alpha"] == 0.1]
+                spec = build_file(tuning, baselines, description)
                 cases += spec["cases"]
         unique = {c["name"]: c for c in cases}
         if not unique:
