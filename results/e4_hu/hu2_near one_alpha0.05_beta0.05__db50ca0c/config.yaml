@@ -1,0 +1,32 @@
+env:
+  name: linear
+  preset: near one
+  n_action: 10
+  gap: 0.1
+population:
+  runs: 200
+  size: 200
+  kind: coupled
+  batch: 1
+rl:
+  name: cl
+  alpha: 0.05
+  params: {}
+coupling:
+  name: success
+  beta: 0.05
+  partners: complete
+  schedule: constant
+  params: {}
+  schedule_params: {}
+train:
+  steps: null
+  horizon_c: 150
+  log_every: 100
+constraint:
+  name: prob_floor
+  params:
+    eps: 0.0001
+seed: 0
+theta: 0.98
+device: cpu

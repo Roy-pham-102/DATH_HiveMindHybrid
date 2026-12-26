@@ -1,0 +1,66 @@
+{
+  "name": "hu1_evenly spaced_alpha0.05",
+  "hash": "914e9830c010800f50cc566de253f6b11665bee3",
+  "config": {
+    "env": {
+      "name": "linear",
+      "preset": "evenly spaced",
+      "n_action": 10,
+      "gap": 0.1
+    },
+    "population": {
+      "runs": 200,
+      "size": 200,
+      "kind": "coupled",
+      "batch": 1
+    },
+    "rl": {
+      "name": "cl",
+      "alpha": 0.05,
+      "params": {}
+    },
+    "coupling": {
+      "name": "success",
+      "beta": 0.2,
+      "partners": "complete",
+      "schedule": "exp_decay",
+      "params": {},
+      "schedule_params": {
+        "tau_frac": 0.5
+      }
+    },
+    "train": {
+      "steps": null,
+      "horizon_c": 150,
+      "log_every": 100
+    },
+    "constraint": {
+      "name": "none",
+      "params": {}
+    },
+    "seed": 0,
+    "theta": 0.98,
+    "device": "cpu"
+  },
+  "summary": {
+    "f_lock": 0.0,
+    "f_lock_ci_low": 0.0,
+    "f_lock_ci_high": 0.0,
+    "f_ok": 0.912925001680851,
+    "f_ok_ci_low": 0.9035750016421079,
+    "f_ok_ci_high": 0.921525627695024,
+    "f_undecided": 0.08707499999552964,
+    "f_undecided_ci_low": 0.07847437470301522,
+    "f_undecided_ci_high": 0.09642500023136381,
+    "t90": 1372.37,
+    "t90_ci_low": 1354.33,
+    "t90_ci_high": 1391.135,
+    "regret_auc": 45.6808521270752,
+    "regret_auc_ci_low": 45.390205237865445,
+    "regret_auc_ci_high": 45.98176098537445,
+    "t90_censored": 0.0,
+    "min_policy": 9.528829557408756e-44,
+    "max_simplex_error": 5.364418029785156e-07,
+    "steps": 3000.0
+  }
+}

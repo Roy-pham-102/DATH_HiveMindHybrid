@@ -1,0 +1,384 @@
+{
+  "meta": {
+    "git_sha": "f828097892a156b350adedc608a364ce41de1866",
+    "git_dirty": true,
+    "python": "3.12.3",
+    "torch": "2.7.0+cu126",
+    "numpy": "2.5.5",
+    "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "device": "cpu",
+    "wall_seconds": 0.0,
+    "finished_at": "2026-12-26 15:08:13"
+  },
+  "cells": [
+    {
+      "idea": "hu2x",
+      "alpha": 0.1,
+      "beta": 0.0005,
+      "preset": "near zero",
+      "seeds": [
+        10000,
+        10001
+      ],
+      "runs": 50,
+      "size": 200,
+      "theta": 0.9,
+      "horizon_c": 300.0,
+      "grid": {
+        "constraint.params.eps": [
+          0.01
+        ]
+      },
+      "baselines": {
+        "const_beta0.0005": {
+          "f_lock": 0.027899999963119627,
+          "t90": 2067.3500000000004,
+          "t90_censored": 0.0,
+          "regret_auc": 37.70317527770996
+        }
+      },
+      "const_betas": [
+        0.0005
+      ],
+      "best_constant": "const_beta0.0005",
+      "candidates": {
+        "hu2x_eps0.01": {
+          "f_lock": 0.0,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 425.3934436035156
+        }
+      },
+      "chosen": "hu2x_eps0.01",
+      "chosen_beats_reference": false
+    },
+    {
+      "idea": "hu2x",
+      "alpha": 0.1,
+      "beta": 0.0005,
+      "preset": "evenly spaced",
+      "seeds": [
+        10000,
+        10001
+      ],
+      "runs": 50,
+      "size": 200,
+      "theta": 0.9,
+      "horizon_c": 300.0,
+      "grid": {
+        "constraint.params.eps": [
+          0.01
+        ]
+      },
+      "baselines": {
+        "const_beta0.0005": {
+          "f_lock": 0.1509000004827976,
+          "t90": 2997.2200000000003,
+          "t90_censored": 0.98,
+          "regret_auc": 70.85870429992676
+        }
+      },
+      "const_betas": [
+        0.0005
+      ],
+      "best_constant": "const_beta0.0005",
+      "candidates": {
+        "hu2x_eps0.01": {
+          "f_lock": 0.0,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 425.6373876953125
+        }
+      },
+      "chosen": "hu2x_eps0.01",
+      "chosen_beats_reference": false
+    },
+    {
+      "idea": "hu2x",
+      "alpha": 0.1,
+      "beta": 0.0005,
+      "preset": "near one",
+      "seeds": [
+        10000,
+        10001
+      ],
+      "runs": 50,
+      "size": 200,
+      "theta": 0.9,
+      "horizon_c": 300.0,
+      "grid": {
+        "constraint.params.eps": [
+          0.01
+        ]
+      },
+      "baselines": {
+        "const_beta0.0005": {
+          "f_lock": 0.22709999941289424,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 95.97037322998047
+        }
+      },
+      "const_betas": [
+        0.0005
+      ],
+      "best_constant": "const_beta0.0005",
+      "candidates": {
+        "hu2x_eps0.01": {
+          "f_lock": 0.0,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 425.8976336669922
+        }
+      },
+      "chosen": "hu2x_eps0.01",
+      "chosen_beats_reference": false
+    },
+    {
+      "idea": "hu2x",
+      "alpha": 0.1,
+      "beta": 0.001,
+      "preset": "near zero",
+      "seeds": [
+        10000,
+        10001
+      ],
+      "runs": 50,
+      "size": 200,
+      "theta": 0.9,
+      "horizon_c": 300.0,
+      "grid": {
+        "constraint.params.eps": [
+          0.01
+        ]
+      },
+      "baselines": {
+        "const_beta0.001": {
+          "f_lock": 0.0037499999161809683,
+          "t90": 1489.33,
+          "t90_censored": 0.0,
+          "regret_auc": 33.423015174865725
+        }
+      },
+      "const_betas": [
+        0.001
+      ],
+      "best_constant": "const_beta0.001",
+      "candidates": {
+        "hu2x_eps0.01": {
+          "f_lock": 0.0,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 425.39277801513674
+        }
+      },
+      "chosen": "hu2x_eps0.01",
+      "chosen_beats_reference": false
+    },
+    {
+      "idea": "hu2x",
+      "alpha": 0.1,
+      "beta": 0.001,
+      "preset": "evenly spaced",
+      "seeds": [
+        10000,
+        10001
+      ],
+      "runs": 50,
+      "size": 200,
+      "theta": 0.9,
+      "horizon_c": 300.0,
+      "grid": {
+        "constraint.params.eps": [
+          0.01
+        ]
+      },
+      "baselines": {
+        "const_beta0.001": {
+          "f_lock": 0.04084999998100102,
+          "t90": 2582.62,
+          "t90_censored": 0.18,
+          "regret_auc": 54.34182933807374
+        }
+      },
+      "const_betas": [
+        0.001
+      ],
+      "best_constant": "const_beta0.001",
+      "candidates": {
+        "hu2x_eps0.01": {
+          "f_lock": 0.0,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 425.6347067260742
+        }
+      },
+      "chosen": "hu2x_eps0.01",
+      "chosen_beats_reference": false
+    },
+    {
+      "idea": "hu2x",
+      "alpha": 0.1,
+      "beta": 0.001,
+      "preset": "near one",
+      "seeds": [
+        10000,
+        10001
+      ],
+      "runs": 50,
+      "size": 200,
+      "theta": 0.9,
+      "horizon_c": 300.0,
+      "grid": {
+        "constraint.params.eps": [
+          0.01
+        ]
+      },
+      "baselines": {
+        "const_beta0.001": {
+          "f_lock": 0.07809999983757734,
+          "t90": 2880.29,
+          "t90_censored": 0.62,
+          "regret_auc": 70.151911277771
+        }
+      },
+      "const_betas": [
+        0.001
+      ],
+      "best_constant": "const_beta0.001",
+      "candidates": {
+        "hu2x_eps0.01": {
+          "f_lock": 0.0,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 425.89349975585935
+        }
+      },
+      "chosen": "hu2x_eps0.01",
+      "chosen_beats_reference": false
+    },
+    {
+      "idea": "hu2x",
+      "alpha": 0.1,
+      "beta": 0.002,
+      "preset": "near zero",
+      "seeds": [
+        10000,
+        10001
+      ],
+      "runs": 50,
+      "size": 200,
+      "theta": 0.9,
+      "horizon_c": 300.0,
+      "grid": {
+        "constraint.params.eps": [
+          0.01
+        ]
+      },
+      "baselines": {
+        "const_beta0.002": {
+          "f_lock": 0.00019999999552965163,
+          "t90": 1159.47,
+          "t90_censored": 0.0,
+          "regret_auc": 30.05452905654907
+        }
+      },
+      "const_betas": [
+        0.002
+      ],
+      "best_constant": "const_beta0.002",
+      "candidates": {
+        "hu2x_eps0.01": {
+          "f_lock": 0.0,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 425.39205963134765
+        }
+      },
+      "chosen": "hu2x_eps0.01",
+      "chosen_beats_reference": false
+    },
+    {
+      "idea": "hu2x",
+      "alpha": 0.1,
+      "beta": 0.002,
+      "preset": "evenly spaced",
+      "seeds": [
+        10000,
+        10001
+      ],
+      "runs": 50,
+      "size": 200,
+      "theta": 0.9,
+      "horizon_c": 300.0,
+      "grid": {
+        "constraint.params.eps": [
+          0.01
+        ]
+      },
+      "baselines": {
+        "const_beta0.002": {
+          "f_lock": 0.003799999915063381,
+          "t90": 1688.98,
+          "t90_censored": 0.01,
+          "regret_auc": 42.26029552459717
+        }
+      },
+      "const_betas": [
+        0.002
+      ],
+      "best_constant": "const_beta0.002",
+      "candidates": {
+        "hu2x_eps0.01": {
+          "f_lock": 0.0,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 425.62938415527344
+        }
+      },
+      "chosen": "hu2x_eps0.01",
+      "chosen_beats_reference": false
+    },
+    {
+      "idea": "hu2x",
+      "alpha": 0.1,
+      "beta": 0.002,
+      "preset": "near one",
+      "seeds": [
+        10000,
+        10001
+      ],
+      "runs": 50,
+      "size": 200,
+      "theta": 0.9,
+      "horizon_c": 300.0,
+      "grid": {
+        "constraint.params.eps": [
+          0.01
+        ]
+      },
+      "baselines": {
+        "const_beta0.002": {
+          "f_lock": 0.012399999825283885,
+          "t90": 1983.03,
+          "t90_censored": 0.0,
+          "regret_auc": 51.08144630432129
+        }
+      },
+      "const_betas": [
+        0.002
+      ],
+      "best_constant": "const_beta0.002",
+      "candidates": {
+        "hu2x_eps0.01": {
+          "f_lock": 0.0,
+          "t90": 3000.0,
+          "t90_censored": 1.0,
+          "regret_auc": 425.8843405151367
+        }
+      },
+      "chosen": "hu2x_eps0.01",
+      "chosen_beats_reference": false
+    }
+  ]
+}
