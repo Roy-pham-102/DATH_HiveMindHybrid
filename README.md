@@ -4,8 +4,14 @@ Does imitation coupling act as variance reduction (an "effective batch size" B_e
 against lock-in of Cross-Learning populations? Baseline: `update_policy_hybrid` of
 [HiveMindRL](../HiveMindRL), re-implemented as a vectorised, reproducible simulator.
 
-Docs: `docs/02_weakness_analysis.md` (why) · `docs/03_experiment_plan.md` (plan) ·
-`docs/04a_scaffold_and_e0.md` (status).
+## Reading guide
+
+1. `docs/02_weakness_analysis.md`: the problem. Why the baseline locks in on a wrong arm.
+2. `docs/03_experiment_plan.md`: hypotheses H1-H5 and experiments E0-E4.
+3. `docs/04a` to `04e3`: what each experiment did and found. E4 is where the improved
+   method (Fermi imitation on an EMA value, `fermi_ema`) comes from.
+4. `docs/05_related_work.md`: related work.
+5. `docs/06_guide_for_reproduce.md`: how to reproduce the results.
 
 ## Install
 
@@ -27,6 +33,18 @@ Colab: torch is preinstalled, so do **not** install requirements from the old re
 
 Finished configurations (same config hash) are skipped, so an interrupted session can be
 restarted. `--force` recomputes, `--only NAME ...` selects configs, `--device cpu|cuda`.
+
+## Interactive simulator
+
+    python scripts/serve_sim.py        # open http://localhost:8765  (--port to change)
+
+Bees are agents (`N`) and nests are arms (`A`). Pick an algorithm per panel (baseline B,
+pure CL, Fermi + EMA `fermi_ema`, MCL, `neutral_matched`, Hu1, Hu2), or compare two with the
+same seed. Controls: number of bees and nests, `alpha`, `beta`, `gap`, `theta`, seed,
+algorithm parameters, preset; Run (one step per 500 ms by default), Step, Back.
+Only the standard library is used for the web layer. Code: `src/hivemind/simulator.py`
+(session and undo history), `src/hivemind/sim_service.py`, `scripts/serve_sim.py`, `app/`.
+The server keeps a single shared session, so use one browser tab.
 
 ## Where things go
 
