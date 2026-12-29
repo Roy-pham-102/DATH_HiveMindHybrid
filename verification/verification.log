@@ -1,0 +1,8 @@
+Archive rows, max abs. error: 358 0.0
+Recomputed cases, runs, matching, exactly equal: 358 71300 358 358
+Distinct config IDs: 350
+Max error vs report incl. CI: 0.0
+Max error across all summary fields: 0.0
+Cases by group Counter({'e4_hu': 87, 'e4_ac': 44, 'e2a_pcl_calibration': 40, 'e2d_sensitivity': 38, 'e3_success_signal': 36, 'e3b_low_beta': 27, 'e2b_coupled_grid': 24, 'e2d_calibration_fine': 15, 'e1_lockin': 12, 'e2d_small_beta': 12, 'e0_reproduce': 7, 'e3c_long_horizon': 6, 'e1b_small_alpha': 4, 'e2c_t90_size_check': 4, 'demo': 2})
+Curve checks [('a0.1_b0.05', 0.0), ('a0.1_b0', 0.0), ('a0.1_b0.001', 0.0), ('cl_imitation_a0.1_b0.05', 0.0), ('cl_pure_a0.1', 0.0)]
+Differences []

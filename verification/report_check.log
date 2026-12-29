@@ -1,0 +1,15 @@
+e1_lockin/analysis.json 7 differences
+e2b_coupled_grid/analysis.json 0 differences
+e2b_coupled_grid/analysis_t90.json 0 differences
+e2d_small_beta/analysis.json 8 differences
+e2d_sensitivity/analysis.md 0 differences
+e3_success_signal/analysis.json 0 differences
+e3b_low_beta/analysis.json 0 differences
+e3c_long_horizon/analysis.json 0 differences
+e4_ac/analysis_ac.json 2 differences
+e4_hu/analysis_hu.json 9 differences
+e4_merged/analysis.json 0 differences
+Printed values: 216 inconsistent rounding: 0
+Report table differences: 0 max numeric difference: 0
+Analysis differences: 26 max numeric difference: 1.2434497875801753e-14
+Additional report tables: 13 rows: 1370

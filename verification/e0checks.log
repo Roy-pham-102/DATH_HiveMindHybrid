@@ -1,0 +1,11 @@
+PASS  pure_cl_a0.1           f_lock       new 0.5839 (se 0.00248)  vs ref 0.593 (se 0.0155), z=-0.58
+PASS  pure_cl_a0.1           f_ok         new 0.4161 (se 0.00248)  vs ref 0.407 (se 0.0155), z=+0.58
+PASS  a0.1_b0.1              f_lock       new 0 (se 0)  vs <= 0.02
+PASS  a0.1_b0.5              f_lock       new 0 (se 0)  vs <= 0.02
+PASS  a0.1_b0.9              f_lock       new 0 (se 0)  vs <= 0.02
+PASS  a0.1_b0.1              f_ok         new 0.9984 (se 0.001)  vs >= 0.98
+PASS  pure_imitation_b0.5    p_opt_final  new 0.1 (se 0)  vs == 0.1 +- 1e-05
+PASS  t90_a0.05_b0.05        t90          new 1380 (se 9.29)  vs ref 1444 (se 81.4), z=-0.79
+PASS  t90_a0.05_b0.5         t90          new 1338 (se 10.4)  vs ref 1490 (se 108), z=-1.40
+
+9 passed, 0 failed

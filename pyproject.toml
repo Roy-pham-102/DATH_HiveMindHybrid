@@ -28,5 +28,6 @@ ignore = ["D203", "D213"]
 "tests/*" = ["D"]
 
 [tool.pytest.ini_options]
+pythonpath = ["src", "."]
 testpaths = ["tests"]
 markers = ["slow: statistical tests that take tens of seconds"]

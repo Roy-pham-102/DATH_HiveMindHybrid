@@ -1,5 +1,7 @@
 # HiveMind-Hybrid
 
+[**Mô phỏng trực tuyến**](https://tienledaithandong.github.io/hivemind-hybrid/) · [Đối chiếu 358 dòng kết quả](https://tienledaithandong.github.io/hivemind-hybrid/#ket-qua) · [Hướng dẫn sử dụng](WEBSITE.md) · [Kiểm chứng](verification/README.md)
+
 Does imitation coupling act as variance reduction (an "effective batch size" B_eff)
 against lock-in of Cross-Learning populations? Baseline: `update_policy_hybrid` of
 [HiveMindRL](../HiveMindRL), re-implemented as a vectorised, reproducible simulator.

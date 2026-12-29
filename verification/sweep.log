@@ -1,0 +1,576 @@
+21:26:52 STARTED 287 199543333.3333333 2.11.0+cu128 1 5
+21:26:52 START e2a_pcl_calibration/a0.02_B256__03401ed1
+21:26:52 START e1b_small_alpha/a0.005_tau150__609f822b
+21:26:52 START e2a_pcl_calibration/a0.02_B200__9cb90127
+21:26:52 START e1b_small_alpha/a0.01_tau300__02bfcd17
+21:26:52 START e2d_sensitivity/N50_b0.01__7fe7538e
+21:27:00 EXACT e2d_sensitivity/N50_b0.01__7fe7538e 8.2 75000 {}
+21:27:00 START e2a_pcl_calibration/a0.02_B128__aafe8516
+21:32:07 EXACT e2a_pcl_calibration/a0.02_B128__aafe8516 306.02 8533333 {}
+21:32:07 START e2a_pcl_calibration/a0.02_B64__753086c6
+21:34:52 EXACT e2a_pcl_calibration/a0.02_B64__753086c6 165.63 4266667 {}
+21:34:53 START e2a_pcl_calibration/a0.05_B256__80b26438
+21:36:37 EXACT e1b_small_alpha/a0.005_tau150__609f822b 585.42 6000000 {}
+21:36:37 START e1b_small_alpha/a0.01_tau150__49467f8d
+21:36:41 EXACT e1b_small_alpha/a0.01_tau300__02bfcd17 589.24 6000000 {}
+21:36:41 START e1b_small_alpha/a0.02_tau300__08fcfb98
+21:37:11 EXACT e2a_pcl_calibration/a0.02_B200__9cb90127 618.73 13333333 {}
+21:37:11 START e2b_coupled_grid/a0.02_b0.01__862c7628
+21:37:29 EXACT e2a_pcl_calibration/a0.05_B256__80b26438 156.09 3413333 {}
+21:37:29 START e2b_coupled_grid/a0.02_b0.05__ee7469b6
+21:38:51 EXACT e2a_pcl_calibration/a0.02_B256__03401ed1 718.75 17066667 {}
+21:38:51 START e2b_coupled_grid/a0.02_b0.2__5c0e2cf1
+21:42:06 EXACT e1b_small_alpha/a0.01_tau150__49467f8d 328.87 3000000 {}
+21:42:06 START e2b_coupled_grid/a0.02_b0.5__6d7bc12f
+21:42:11 EXACT e1b_small_alpha/a0.02_tau300__08fcfb98 329.43 3000000 {}
+21:42:11 START e2b_coupled_grid/a0.02_b0.8__2c787db5
+21:42:40 EXACT e2b_coupled_grid/a0.02_b0.01__862c7628 328.65 3000000 {}
+21:42:40 START e2b_coupled_grid/a0.02_b0__e732f039
+21:42:58 EXACT e2b_coupled_grid/a0.02_b0.05__ee7469b6 328.43 3000000 {}
+21:42:58 START e2a_pcl_calibration/a0.05_B200__025c0ceb
+21:44:10 EXACT e2b_coupled_grid/a0.02_b0.2__5c0e2cf1 319.33 3000000 {}
+21:44:10 START e2a_pcl_calibration/a0.02_B32__9dd30ca1
+21:44:39 EXACT e2a_pcl_calibration/a0.05_B200__025c0ceb 101.17 2666667 {}
+21:44:39 START e2c_t90_size_check/a0.2_B64__287881de
+21:45:48 EXACT e2a_pcl_calibration/a0.02_B32__9dd30ca1 97.35 2133333 {}
+21:45:48 START e2a_pcl_calibration/a0.05_B128__c764e798
+21:46:32 EXACT e2c_t90_size_check/a0.2_B64__287881de 113.12 2133333 {}
+21:46:32 START e2a_pcl_calibration/a0.1_B256__5f1a671e
+21:46:49 EXACT e2a_pcl_calibration/a0.05_B128__c764e798 60.9 1706667 {}
+21:46:49 START e2d_sensitivity/N1000_b0.001__2621161e
+21:47:05 EXACT e2b_coupled_grid/a0.02_b0.5__6d7bc12f 298.79 3000000 {}
+21:47:05 START e2d_sensitivity/N1000_b0.002__7fbf05ab
+21:47:09 EXACT e2b_coupled_grid/a0.02_b0.8__2c787db5 297.98 3000000 {}
+21:47:09 START e2d_sensitivity/N1000_b0.005__bb557afd
+21:47:35 EXACT e2b_coupled_grid/a0.02_b0__e732f039 295.55 3000000 {}
+21:47:35 START e2d_sensitivity/N1000_b0.01__325774b7
+21:47:45 EXACT e2a_pcl_calibration/a0.1_B256__5f1a671e 72.07 1706667 {}
+21:47:45 START e2a_pcl_calibration/a0.1_B200__2e83f3db
+21:48:38 EXACT e2a_pcl_calibration/a0.1_B200__2e83f3db 52.58 1333333 {}
+21:48:38 START e2a_pcl_calibration/a0.02_B16__ae1db86a
+21:49:46 EXACT e2a_pcl_calibration/a0.02_B16__ae1db86a 67.83 1066667 {}
+21:49:46 START e2c_t90_size_check/a0.1_B16__8c3b58f6
+21:50:37 EXACT e2c_t90_size_check/a0.1_B16__8c3b58f6 51.01 1066667 {}
+21:50:37 START e2a_pcl_calibration/a0.05_B64__b5d3b7cf
+21:50:44 EXACT e2d_sensitivity/N1000_b0.002__7fbf05ab 218.73 1500000 {}
+21:50:44 START e2a_pcl_calibration/a0.1_B128__112c7c00
+21:50:48 EXACT e2d_sensitivity/N1000_b0.001__2621161e 239.03 1500000 {}
+21:50:48 START e2a_pcl_calibration/a0.2_B256__6da1e546
+21:50:59 EXACT e2d_sensitivity/N1000_b0.005__bb557afd 229.72 1500000 {}
+21:50:59 START e2a_pcl_calibration/a0.2_B200__66f2847d
+21:51:10 EXACT e2a_pcl_calibration/a0.05_B64__b5d3b7cf 32.43 853333 {}
+21:51:10 START e2b_coupled_grid/a0.05_b0.01__3063b995
+21:51:15 EXACT e2a_pcl_calibration/a0.1_B128__112c7c00 30.48 853333 {}
+21:51:15 START e2b_coupled_grid/a0.05_b0.05__db596579
+21:51:25 EXACT e2d_sensitivity/N1000_b0.01__325774b7 229.05 1500000 {}
+21:51:25 START e2b_coupled_grid/a0.05_b0.2__5989c74c
+21:51:25 EXACT e2a_pcl_calibration/a0.2_B200__66f2847d 26.01 666667 {}
+21:51:25 START e2b_coupled_grid/a0.05_b0.5__52affc6f
+21:51:26 EXACT e2a_pcl_calibration/a0.2_B256__6da1e546 37.54 853333 {}
+21:51:26 START e2b_coupled_grid/a0.05_b0.8__f99a80fe
+21:52:12 EXACT e2b_coupled_grid/a0.05_b0.01__3063b995 61.86 600000 {}
+21:52:12 START e2b_coupled_grid/a0.05_b0__830a220d
+21:52:17 EXACT e2b_coupled_grid/a0.05_b0.05__db596579 61.83 600000 {}
+21:52:17 START e2d_small_beta/a0.05_b0.0005__5c0a9313
+21:52:27 EXACT e2b_coupled_grid/a0.05_b0.2__5989c74c 62.0 600000 {}
+21:52:27 START e2d_small_beta/a0.05_b0.001__1801e15f
+21:52:27 EXACT e2b_coupled_grid/a0.05_b0.5__52affc6f 61.88 600000 {}
+21:52:27 START e2d_small_beta/a0.05_b0.002__a4a15ab0
+21:52:28 EXACT e2b_coupled_grid/a0.05_b0.8__f99a80fe 61.56 600000 {}
+21:52:28 START e2d_small_beta/a0.05_b0.005__3e3c62d1
+21:53:13 EXACT e2b_coupled_grid/a0.05_b0__830a220d 60.66 600000 {}
+21:53:13 START e3_success_signal/nameanti_presetevenly spaced_alpha0.05_beta0.05__be3df4c4
+21:53:18 EXACT e2d_small_beta/a0.05_b0.0005__5c0a9313 60.56 600000 {}
+21:53:18 START e3_success_signal/nameanti_presetevenly spaced_alpha0.05_beta0.2__63cce9b4
+21:53:28 EXACT e2d_small_beta/a0.05_b0.001__1801e15f 60.47 600000 {}
+21:53:28 START e3_success_signal/nameanti_presetnear one_alpha0.05_beta0.05__0d4221d3
+21:53:28 EXACT e2d_small_beta/a0.05_b0.002__a4a15ab0 60.81 600000 {}
+21:53:28 START e3_success_signal/nameanti_presetnear one_alpha0.05_beta0.2__21aa7ffc
+21:53:29 EXACT e2d_small_beta/a0.05_b0.005__3e3c62d1 60.41 600000 {}
+21:53:29 START e3_success_signal/nameanti_presetnear zero_alpha0.05_beta0.05__25d24ebe
+21:54:14 EXACT e3_success_signal/nameanti_presetevenly spaced_alpha0.05_beta0.05__be3df4c4 61.49 600000 {}
+21:54:14 START e3_success_signal/nameanti_presetnear zero_alpha0.05_beta0.2__03b4f6f9
+21:54:20 EXACT e3_success_signal/nameanti_presetevenly spaced_alpha0.05_beta0.2__63cce9b4 61.47 600000 {}
+21:54:20 START e3_success_signal/nameneutral_matched_presetevenly spaced_alpha0.05_beta0.05__ab1b3240
+21:54:29 EXACT e3_success_signal/nameanti_presetnear one_alpha0.05_beta0.05__0d4221d3 61.48 600000 {}
+21:54:29 START e3_success_signal/nameneutral_matched_presetevenly spaced_alpha0.05_beta0.2__2764cf11
+21:54:30 EXACT e3_success_signal/nameanti_presetnear zero_alpha0.05_beta0.05__25d24ebe 61.14 600000 {}
+21:54:30 START e3_success_signal/nameneutral_matched_presetnear one_alpha0.05_beta0.05__c69a7404
+21:54:30 EXACT e3_success_signal/nameanti_presetnear one_alpha0.05_beta0.2__21aa7ffc 61.71 600000 {}
+21:54:30 START e3_success_signal/nameneutral_matched_presetnear one_alpha0.05_beta0.2__fca0d93c
+21:55:16 EXACT e3_success_signal/nameanti_presetnear zero_alpha0.05_beta0.2__03b4f6f9 61.97 600000 {}
+21:55:16 START e3_success_signal/nameneutral_matched_presetnear zero_alpha0.05_beta0.05__29f83d59
+21:55:22 EXACT e3_success_signal/nameneutral_matched_presetevenly spaced_alpha0.05_beta0.05__ab1b3240 61.87 600000 {}
+21:55:22 START e3_success_signal/nameneutral_matched_presetnear zero_alpha0.05_beta0.2__d8446a33
+21:55:31 EXACT e3_success_signal/nameneutral_matched_presetevenly spaced_alpha0.05_beta0.2__2764cf11 61.47 600000 {}
+21:55:31 START e3_success_signal/namesuccess_presetevenly spaced_alpha0.05_beta0.05__db596579
+21:55:32 EXACT e3_success_signal/nameneutral_matched_presetnear one_alpha0.05_beta0.05__c69a7404 61.4 600000 {}
+21:55:32 START e3_success_signal/namesuccess_presetevenly spaced_alpha0.05_beta0.2__5989c74c
+21:55:32 EXACT e3_success_signal/nameneutral_matched_presetnear one_alpha0.05_beta0.2__fca0d93c 61.78 600000 {}
+21:55:32 START e3_success_signal/namesuccess_presetnear one_alpha0.05_beta0.05__4a8509ad
+21:56:21 EXACT e3_success_signal/nameneutral_matched_presetnear zero_alpha0.05_beta0.05__29f83d59 64.52 600000 {}
+21:56:21 START e3_success_signal/namesuccess_presetnear one_alpha0.05_beta0.2__d02bd95c
+21:56:26 EXACT e3_success_signal/nameneutral_matched_presetnear zero_alpha0.05_beta0.2__d8446a33 63.78 600000 {}
+21:56:26 START e3_success_signal/namesuccess_presetnear zero_alpha0.05_beta0.05__99ee5b10
+21:56:35 EXACT e3_success_signal/namesuccess_presetevenly spaced_alpha0.05_beta0.2__5989c74c 63.12 600000 {}
+21:56:35 START e3_success_signal/namesuccess_presetnear zero_alpha0.05_beta0.2__f7bf8f19
+21:56:35 EXACT e3_success_signal/namesuccess_presetevenly spaced_alpha0.05_beta0.05__db596579 63.95 600000 {}
+21:56:35 START e3c_long_horizon/nameanti_beta0.05__e2d5ea4c
+21:56:37 EXACT e3_success_signal/namesuccess_presetnear one_alpha0.05_beta0.05__4a8509ad 63.86 600000 {}
+21:56:37 START e3c_long_horizon/nameanti_beta0.2__b1d37c1f
+21:57:23 EXACT e3_success_signal/namesuccess_presetnear one_alpha0.05_beta0.2__d02bd95c 61.41 600000 {}
+21:57:23 START e3c_long_horizon/nameneutral_matched_beta0.05__adefaa68
+21:57:27 EXACT e3_success_signal/namesuccess_presetnear zero_alpha0.05_beta0.05__99ee5b10 60.66 600000 {}
+21:57:27 START e3c_long_horizon/nameneutral_matched_beta0.2__38c1ea55
+21:57:36 EXACT e3_success_signal/namesuccess_presetnear zero_alpha0.05_beta0.2__f7bf8f19 60.44 600000 {}
+21:57:36 START e3c_long_horizon/namesuccess_beta0.05__2ba03a05
+21:57:37 EXACT e3c_long_horizon/nameanti_beta0.05__e2d5ea4c 61.44 600000 {}
+21:57:37 START e3c_long_horizon/namesuccess_beta0.2__aa8f55e5
+21:57:38 EXACT e3c_long_horizon/nameanti_beta0.2__b1d37c1f 61.54 600000 {}
+21:57:38 START e4_ac/ratematched_evenly_spaced_a0.05_b0.05__ddf67aee
+21:58:25 EXACT e3c_long_horizon/nameneutral_matched_beta0.05__adefaa68 61.54 600000 {}
+21:58:25 START e4_ac/ratematched_evenly_spaced_a0.05_b0.2__8cce6d86
+21:58:29 EXACT e3c_long_horizon/nameneutral_matched_beta0.2__38c1ea55 61.61 600000 {}
+21:58:29 START e4_ac/ratematched_near_one_a0.05_b0.05__63e87e00
+21:58:37 EXACT e3c_long_horizon/namesuccess_beta0.05__2ba03a05 61.09 600000 {}
+21:58:37 START e4_ac/ratematched_near_one_a0.05_b0.2__17769f5d
+21:58:38 EXACT e3c_long_horizon/namesuccess_beta0.2__aa8f55e5 61.19 600000 {}
+21:58:38 START e4_ac/ratematched_near_zero_a0.05_b0.05__a382fbab
+21:58:40 EXACT e4_ac/ratematched_evenly_spaced_a0.05_b0.05__ddf67aee 61.14 600000 {}
+21:58:40 START e4_ac/ratematched_near_zero_a0.05_b0.2__aad227e0
+21:59:21 EXACT e4_ac/ratematched_evenly_spaced_a0.05_b0.2__8cce6d86 56.57 600000 {}
+21:59:21 START e4_hu/base_evenly spaced_alpha0.05_beta0.4__b3ff7bcc
+21:59:25 EXACT e4_ac/ratematched_near_one_a0.05_b0.05__63e87e00 56.49 600000 {}
+21:59:25 START e4_hu/base_evenly spaced_alpha0.1_beta0.0005_h300__47fab466
+21:59:32 EXACT e4_ac/ratematched_near_one_a0.05_b0.2__17769f5d 54.9 600000 {}
+21:59:32 START e4_hu/base_evenly spaced_alpha0.1_beta0.0005_h300_theta0.9__3eae09c6
+21:59:33 EXACT e4_ac/ratematched_near_zero_a0.05_b0.05__a382fbab 54.43 600000 {}
+21:59:33 START e4_hu/base_evenly spaced_alpha0.1_beta0.001_h300__8cbbc68b
+21:59:34 EXACT e4_ac/ratematched_near_zero_a0.05_b0.2__aad227e0 53.99 600000 {}
+21:59:34 START e4_hu/base_evenly spaced_alpha0.1_beta0.001_h300_theta0.9__904c3c4d
+22:00:13 EXACT e4_hu/base_evenly spaced_alpha0.05_beta0.4__b3ff7bcc 51.54 600000 {}
+22:00:13 START e4_hu/base_evenly spaced_alpha0.1_beta0.002_h300__f9ea0a6e
+22:00:17 EXACT e4_hu/base_evenly spaced_alpha0.1_beta0.0005_h300__47fab466 51.66 600000 {}
+22:00:17 START e4_hu/base_evenly spaced_alpha0.1_beta0.002_h300_theta0.9__9cb97bbd
+22:00:25 EXACT e4_hu/base_evenly spaced_alpha0.1_beta0.0005_h300_theta0.9__3eae09c6 52.96 600000 {}
+22:00:25 START e4_hu/base_evenly spaced_alpha0.1_beta0.02_h300__cdb37837
+22:00:26 EXACT e4_hu/base_evenly spaced_alpha0.1_beta0.001_h300__8cbbc68b 52.92 600000 {}
+22:00:26 START e4_hu/base_near one_alpha0.05_beta0.4__aaba8ca0
+22:00:27 EXACT e4_hu/base_evenly spaced_alpha0.1_beta0.001_h300_theta0.9__904c3c4d 52.67 600000 {}
+22:00:27 START e4_hu/base_near one_alpha0.1_beta0.0005_h300__853391b2
+22:01:01 EXACT e4_hu/base_evenly spaced_alpha0.1_beta0.002_h300__f9ea0a6e 47.59 600000 {}
+22:01:01 START e4_hu/base_near one_alpha0.1_beta0.0005_h300_theta0.9__7b2e6730
+22:01:04 EXACT e4_hu/base_evenly spaced_alpha0.1_beta0.002_h300_theta0.9__9cb97bbd 46.29 600000 {}
+22:01:04 START e4_hu/base_near one_alpha0.1_beta0.001_h300__cfc727a4
+22:01:09 EXACT e4_hu/base_evenly spaced_alpha0.1_beta0.02_h300__cdb37837 43.4 600000 {}
+22:01:09 START e4_hu/base_near one_alpha0.1_beta0.001_h300_theta0.9__f161f83a
+22:01:09 EXACT e4_hu/base_near one_alpha0.05_beta0.4__aaba8ca0 42.94 600000 {}
+22:01:09 START e4_hu/base_near one_alpha0.1_beta0.002_h300__04b2165d
+22:01:09 EXACT e4_hu/base_near one_alpha0.1_beta0.0005_h300__853391b2 42.63 600000 {}
+22:01:09 START e4_hu/base_near one_alpha0.1_beta0.002_h300_theta0.9__e459817d
+22:01:40 EXACT e4_hu/base_near one_alpha0.1_beta0.0005_h300_theta0.9__7b2e6730 38.58 600000 {}
+22:01:40 START e4_hu/base_near one_alpha0.1_beta0.02_h300__40825b97
+22:01:42 EXACT e4_hu/base_near one_alpha0.1_beta0.001_h300__cfc727a4 38.51 600000 {}
+22:01:42 START e4_hu/base_near zero_alpha0.05_beta0.4__dfef02cf
+22:01:47 EXACT e4_hu/base_near one_alpha0.1_beta0.001_h300_theta0.9__f161f83a 38.08 600000 {}
+22:01:47 START e4_hu/base_near zero_alpha0.1_beta0.0005_h300__e8688616
+22:01:47 EXACT e4_hu/base_near one_alpha0.1_beta0.002_h300__04b2165d 38.16 600000 {}
+22:01:47 START e4_hu/base_near zero_alpha0.1_beta0.0005_h300_theta0.9__51703f5c
+22:01:48 EXACT e4_hu/base_near one_alpha0.1_beta0.002_h300_theta0.9__e459817d 38.13 600000 {}
+22:01:48 START e4_hu/base_near zero_alpha0.1_beta0.001_h300__4ff89579
+22:02:18 EXACT e4_hu/base_near one_alpha0.1_beta0.02_h300__40825b97 37.75 600000 {}
+22:02:18 START e4_hu/base_near zero_alpha0.1_beta0.001_h300_theta0.9__e144f9c8
+22:02:21 EXACT e4_hu/base_near zero_alpha0.05_beta0.4__dfef02cf 38.29 600000 {}
+22:02:21 START e4_hu/base_near zero_alpha0.1_beta0.002_h300__04e22949
+22:02:27 EXACT e4_hu/base_near zero_alpha0.1_beta0.0005_h300__e8688616 39.72 600000 {}
+22:02:27 START e4_hu/base_near zero_alpha0.1_beta0.002_h300_theta0.9__bc423616
+22:02:27 EXACT e4_hu/base_near zero_alpha0.1_beta0.0005_h300_theta0.9__51703f5c 39.68 600000 {}
+22:02:27 START e4_hu/base_near zero_alpha0.1_beta0.02_h300__441e70fd
+22:02:28 EXACT e4_hu/base_near zero_alpha0.1_beta0.001_h300__4ff89579 39.86 600000 {}
+22:02:28 START e4_hu/hu1_evenly spaced_alpha0.05__914e9830
+22:03:06 EXACT e4_hu/base_near zero_alpha0.1_beta0.001_h300_theta0.9__e144f9c8 47.78 600000 {}
+22:03:06 START e4_hu/hu1_evenly spaced_alpha0.1_h300__d108b9ea
+22:03:09 EXACT e4_hu/base_near zero_alpha0.1_beta0.002_h300__04e22949 48.5 600000 {}
+22:03:09 START e4_hu/hu1_near one_alpha0.05__26405db3
+22:03:15 EXACT e4_hu/base_near zero_alpha0.1_beta0.002_h300_theta0.9__bc423616 48.37 600000 {}
+22:03:15 START e4_hu/hu1_near one_alpha0.1_h300__1748c06e
+22:03:16 EXACT e4_hu/base_near zero_alpha0.1_beta0.02_h300__441e70fd 48.74 600000 {}
+22:03:16 START e4_hu/hu1_near zero_alpha0.05__b0962d42
+22:03:17 EXACT e4_hu/hu1_evenly spaced_alpha0.05__914e9830 48.71 600000 {}
+22:03:17 START e4_hu/hu1_near zero_alpha0.1_h300__61616e10
+22:03:57 EXACT e4_hu/hu1_evenly spaced_alpha0.1_h300__d108b9ea 51.05 600000 {}
+22:03:57 START e4_hu/hu2_evenly spaced_alpha0.05_beta0.05__6543cf2c
+22:04:02 EXACT e4_hu/hu1_near one_alpha0.05__26405db3 52.05 600000 {}
+22:04:02 START e4_hu/hu2_evenly spaced_alpha0.05_beta0.2__07077c3d
+22:04:08 EXACT e4_hu/hu1_near one_alpha0.1_h300__1748c06e 52.29 600000 {}
+22:04:08 START e4_hu/hu2_evenly spaced_alpha0.1_beta0.0005_h300__593b8d0d
+22:04:09 EXACT e4_hu/hu1_near zero_alpha0.1_h300__61616e10 52.26 600000 {}
+22:04:09 START e4_hu/hu2_evenly spaced_alpha0.1_beta0.001_h300__edaf4fa0
+22:04:09 EXACT e4_hu/hu1_near zero_alpha0.05__b0962d42 52.84 600000 {}
+22:04:09 START e4_hu/hu2_evenly spaced_alpha0.1_beta0.002_h300__86c41573
+22:04:56 EXACT e4_hu/hu2_evenly spaced_alpha0.05_beta0.05__6543cf2c 58.96 600000 {}
+22:04:56 START e4_hu/hu2_near one_alpha0.05_beta0.05__db50ca0c
+22:05:01 EXACT e4_hu/hu2_evenly spaced_alpha0.05_beta0.2__07077c3d 59.24 600000 {}
+22:05:01 START e4_hu/hu2_near one_alpha0.05_beta0.2__ba49dadc
+22:05:07 EXACT e4_hu/hu2_evenly spaced_alpha0.1_beta0.0005_h300__593b8d0d 58.64 600000 {}
+22:05:07 START e4_hu/hu2_near one_alpha0.1_beta0.0005_h300__0068064f
+22:05:08 EXACT e4_hu/hu2_evenly spaced_alpha0.1_beta0.001_h300__edaf4fa0 58.89 600000 {}
+22:05:08 START e4_hu/hu2_near one_alpha0.1_beta0.001_h300__c9085859
+22:05:09 EXACT e4_hu/hu2_evenly spaced_alpha0.1_beta0.002_h300__86c41573 59.74 600000 {}
+22:05:09 START e4_hu/hu2_near one_alpha0.1_beta0.002_h300__a7a65bd3
+22:06:01 EXACT e4_hu/hu2_near one_alpha0.05_beta0.05__db50ca0c 64.88 600000 {}
+22:06:01 START e4_hu/hu2_near zero_alpha0.05_beta0.05__f00771ab
+22:06:08 EXACT e4_hu/hu2_near one_alpha0.05_beta0.2__ba49dadc 66.23 600000 {}
+22:06:08 START e4_hu/hu2_near zero_alpha0.05_beta0.2__c8c42329
+22:06:15 EXACT e4_hu/hu2_near one_alpha0.1_beta0.0005_h300__0068064f 67.92 600000 {}
+22:06:15 START e4_hu/hu2_near zero_alpha0.1_beta0.0005_h300__d66ab146
+22:06:17 EXACT e4_hu/hu2_near one_alpha0.1_beta0.001_h300__c9085859 68.53 600000 {}
+22:06:17 START e4_hu/hu2_near zero_alpha0.1_beta0.001_h300__5af32943
+22:06:19 EXACT e4_hu/hu2_near one_alpha0.1_beta0.002_h300__a7a65bd3 69.92 600000 {}
+22:06:19 START e4_hu/hu2_near zero_alpha0.1_beta0.002_h300__a80ce956
+22:07:15 EXACT e4_hu/hu2_near zero_alpha0.05_beta0.05__f00771ab 73.46 600000 {}
+22:07:15 START e4_hu/hu2s_evenly spaced_alpha0.1_beta0.0005_h300__5f442958
+22:07:21 EXACT e4_hu/hu2_near zero_alpha0.05_beta0.2__c8c42329 73.43 600000 {}
+22:07:21 START e4_hu/hu2s_evenly spaced_alpha0.1_beta0.001_h300__ec55de43
+22:07:28 EXACT e4_hu/hu2_near zero_alpha0.1_beta0.0005_h300__d66ab146 72.46 600000 {}
+22:07:28 START e4_hu/hu2s_evenly spaced_alpha0.1_beta0.002_h300__986b0941
+22:07:29 EXACT e4_hu/hu2_near zero_alpha0.1_beta0.001_h300__5af32943 72.16 600000 {}
+22:07:29 START e4_hu/hu2s_near one_alpha0.1_beta0.0005_h300__cf71e45f
+22:07:32 EXACT e4_hu/hu2_near zero_alpha0.1_beta0.002_h300__a80ce956 72.16 600000 {}
+22:07:32 START e4_hu/hu2s_near one_alpha0.1_beta0.001_h300__0e5c6108
+22:08:23 EXACT e4_hu/hu2s_evenly spaced_alpha0.1_beta0.0005_h300__5f442958 67.8 600000 {}
+22:08:23 START e4_hu/hu2s_near one_alpha0.1_beta0.002_h300__d7c64862
+22:08:30 EXACT e4_hu/hu2s_evenly spaced_alpha0.1_beta0.001_h300__ec55de43 68.32 600000 {}
+22:08:30 START e4_hu/hu2s_near zero_alpha0.1_beta0.0005_h300__e1924643
+22:08:36 EXACT e4_hu/hu2s_evenly spaced_alpha0.1_beta0.002_h300__986b0941 68.33 600000 {}
+22:08:36 START e4_hu/hu2s_near zero_alpha0.1_beta0.001_h300__58032eb4
+22:08:39 EXACT e4_hu/hu2s_near one_alpha0.1_beta0.0005_h300__cf71e45f 69.2 600000 {}
+22:08:39 START e4_hu/hu2s_near zero_alpha0.1_beta0.002_h300__5038b1d7
+22:08:41 EXACT e4_hu/hu2s_near one_alpha0.1_beta0.001_h300__0e5c6108 68.99 600000 {}
+22:08:41 START e4_hu/hu2x_evenly spaced_alpha0.1_beta0.0005_h300__84604665
+22:09:34 EXACT e4_hu/hu2s_near one_alpha0.1_beta0.002_h300__d7c64862 70.62 600000 {}
+22:09:34 START e4_hu/hu2x_evenly spaced_alpha0.1_beta0.001_h300__b7474e86
+22:09:40 EXACT e4_hu/hu2s_near zero_alpha0.1_beta0.0005_h300__e1924643 69.45 600000 {}
+22:09:40 START e4_hu/hu2x_evenly spaced_alpha0.1_beta0.002_h300__f0fdc3b3
+22:09:46 EXACT e4_hu/hu2s_near zero_alpha0.1_beta0.001_h300__58032eb4 69.5 600000 {}
+22:09:46 START e4_hu/hu2x_near one_alpha0.1_beta0.0005_h300__8308d67c
+22:09:49 EXACT e4_hu/hu2s_near zero_alpha0.1_beta0.002_h300__5038b1d7 69.58 600000 {}
+22:09:49 START e4_hu/hu2x_near one_alpha0.1_beta0.001_h300__6f4bcc9a
+22:09:56 EXACT e4_hu/hu2x_evenly spaced_alpha0.1_beta0.0005_h300__84604665 74.28 600000 {}
+22:09:56 START e4_hu/hu2x_near one_alpha0.1_beta0.002_h300__82d3d0a9
+22:10:47 EXACT e4_hu/hu2x_evenly spaced_alpha0.1_beta0.001_h300__b7474e86 72.98 600000 {}
+22:10:47 START e4_hu/hu2x_near zero_alpha0.1_beta0.0005_h300__f1f1e4ab
+22:10:53 EXACT e4_hu/hu2x_evenly spaced_alpha0.1_beta0.002_h300__f0fdc3b3 72.81 600000 {}
+22:10:53 START e4_hu/hu2x_near zero_alpha0.1_beta0.001_h300__bbbda862
+22:10:59 EXACT e4_hu/hu2x_near one_alpha0.1_beta0.0005_h300__8308d67c 72.29 600000 {}
+22:10:59 START e4_hu/hu2x_near zero_alpha0.1_beta0.002_h300__6f4be7d8
+22:11:01 EXACT e4_hu/hu2x_near one_alpha0.1_beta0.001_h300__6f4bcc9a 72.12 600000 {}
+22:11:01 START e2a_pcl_calibration/a0.02_B8__a072b2a4
+22:11:08 EXACT e4_hu/hu2x_near one_alpha0.1_beta0.002_h300__82d3d0a9 71.7 600000 {}
+22:11:08 START e2c_t90_size_check/a0.2_B16__be9c0dad
+22:11:34 EXACT e2c_t90_size_check/a0.2_B16__be9c0dad 26.2 533333 {}
+22:11:34 START e2a_pcl_calibration/a0.05_B32__b36dfd0f
+22:11:51 EXACT e4_hu/hu2x_near zero_alpha0.1_beta0.0005_h300__f1f1e4ab 63.84 600000 {}
+22:11:51 START e2a_pcl_calibration/a0.1_B64__0b509b69
+22:11:52 EXACT e2a_pcl_calibration/a0.02_B8__a072b2a4 50.63 533333 {}
+22:11:52 START e2a_pcl_calibration/a0.2_B128__39f648f2
+22:11:55 EXACT e2a_pcl_calibration/a0.05_B32__b36dfd0f 20.68 426667 {}
+22:11:55 START e2d_sensitivity/th0.95_b0.001__f6f8d23a
+22:11:55 EXACT e4_hu/hu2x_near zero_alpha0.1_beta0.001_h300__bbbda862 62.4 600000 {}
+22:11:55 START e2d_sensitivity/th0.95_b0.002__3b64107c
+22:12:01 EXACT e4_hu/hu2x_near zero_alpha0.1_beta0.002_h300__6f4be7d8 61.89 600000 {}
+22:12:01 START e2d_sensitivity/th0.95_b0.005__1a756667
+22:12:09 EXACT e2a_pcl_calibration/a0.2_B128__39f648f2 16.95 426667 {}
+22:12:09 START e2d_sensitivity/th0.95_b0.01__2c9f25fe
+22:12:10 EXACT e2a_pcl_calibration/a0.1_B64__0b509b69 18.31 426667 {}
+22:12:10 START e2d_sensitivity/th0.9_b0.001__0ed17154
+22:12:27 EXACT e2d_sensitivity/th0.95_b0.001__f6f8d23a 31.65 300000 {}
+22:12:27 START e2d_sensitivity/th0.9_b0.002__3bb128c8
+22:12:27 EXACT e2d_sensitivity/th0.95_b0.002__3b64107c 31.59 300000 {}
+22:12:27 START e2d_sensitivity/th0.9_b0.005__d64d594e
+22:12:33 EXACT e2d_sensitivity/th0.95_b0.005__1a756667 31.65 300000 {}
+22:12:33 START e2d_sensitivity/th0.9_b0.01__8f7c3f98
+22:12:42 EXACT e2d_sensitivity/th0.95_b0.01__2c9f25fe 32.58 300000 {}
+22:12:42 START e3_success_signal/nameanti_presetevenly spaced_alpha0.1_beta0.05__2f6723dc
+22:12:42 EXACT e2d_sensitivity/th0.9_b0.001__0ed17154 32.4 300000 {}
+22:12:42 START e3_success_signal/nameanti_presetnear one_alpha0.1_beta0.05__0580dfa2
+22:13:00 EXACT e2d_sensitivity/th0.9_b0.002__3bb128c8 32.79 300000 {}
+22:13:00 START e3_success_signal/nameanti_presetnear one_alpha0.1_beta0.2__92afe977
+22:13:00 EXACT e2d_sensitivity/th0.9_b0.005__d64d594e 32.81 300000 {}
+22:13:00 START e3_success_signal/nameanti_presetnear zero_alpha0.1_beta0.05__18118dee
+22:13:06 EXACT e2d_sensitivity/th0.9_b0.01__8f7c3f98 32.79 300000 {}
+22:13:06 START e3_success_signal/nameanti_presetnear zero_alpha0.1_beta0.2__55f16c9f
+22:13:15 EXACT e3_success_signal/nameanti_presetevenly spaced_alpha0.1_beta0.05__2f6723dc 32.99 300000 {}
+22:13:15 START e3_success_signal/nameneutral_matched_presetevenly spaced_alpha0.1_beta0.05__ca411c43
+22:13:16 EXACT e3_success_signal/nameanti_presetnear one_alpha0.1_beta0.05__0580dfa2 33.22 300000 {}
+22:13:16 START e3_success_signal/nameneutral_matched_presetnear one_alpha0.1_beta0.05__bae89b36
+22:13:33 EXACT e3_success_signal/nameanti_presetnear zero_alpha0.1_beta0.05__18118dee 32.32 300000 {}
+22:13:33 START e3_success_signal/nameneutral_matched_presetnear one_alpha0.1_beta0.2__19c8ab60
+22:13:33 EXACT e3_success_signal/nameanti_presetnear one_alpha0.1_beta0.2__92afe977 32.59 300000 {}
+22:13:33 START e3_success_signal/nameneutral_matched_presetnear zero_alpha0.1_beta0.05__f89cf902
+22:13:38 EXACT e3_success_signal/nameanti_presetnear zero_alpha0.1_beta0.2__55f16c9f 31.98 300000 {}
+22:13:38 START e3_success_signal/nameneutral_matched_presetnear zero_alpha0.1_beta0.2__dbe86c0f
+22:13:48 EXACT e3_success_signal/nameneutral_matched_presetevenly spaced_alpha0.1_beta0.05__ca411c43 32.34 300000 {}
+22:13:48 START e3_success_signal/namesuccess_presetevenly spaced_alpha0.1_beta0.05__294441ef
+22:13:48 EXACT e3_success_signal/nameneutral_matched_presetnear one_alpha0.1_beta0.05__bae89b36 32.27 300000 {}
+22:13:48 START e3_success_signal/namesuccess_presetnear one_alpha0.1_beta0.05__40ed1acb
+22:14:06 EXACT e3_success_signal/nameneutral_matched_presetnear zero_alpha0.1_beta0.05__f89cf902 32.75 300000 {}
+22:14:06 START e3_success_signal/namesuccess_presetnear zero_alpha0.1_beta0.05__9c3a83c3
+22:14:06 EXACT e3_success_signal/nameneutral_matched_presetnear one_alpha0.1_beta0.2__19c8ab60 32.82 300000 {}
+22:14:06 START e3b_low_beta/nameanti_presetevenly spaced_beta0.005__3832e733
+22:14:11 EXACT e3_success_signal/nameneutral_matched_presetnear zero_alpha0.1_beta0.2__dbe86c0f 32.68 300000 {}
+22:14:11 START e3b_low_beta/nameanti_presetevenly spaced_beta0.01__33a28c20
+22:14:21 EXACT e3_success_signal/namesuccess_presetevenly spaced_alpha0.1_beta0.05__294441ef 33.02 300000 {}
+22:14:21 START e3b_low_beta/nameanti_presetevenly spaced_beta0.02__c78a2ead
+22:14:22 EXACT e3_success_signal/namesuccess_presetnear one_alpha0.1_beta0.05__40ed1acb 33.81 300000 {}
+22:14:22 START e3b_low_beta/nameanti_presetnear one_beta0.005__732671b3
+22:14:39 EXACT e3_success_signal/namesuccess_presetnear zero_alpha0.1_beta0.05__9c3a83c3 32.93 300000 {}
+22:14:39 START e3b_low_beta/nameanti_presetnear one_beta0.01__e06b96ec
+22:14:39 EXACT e3b_low_beta/nameanti_presetevenly spaced_beta0.005__3832e733 33.17 300000 {}
+22:14:39 START e3b_low_beta/nameanti_presetnear one_beta0.02__eb8281d1
+22:14:44 EXACT e3b_low_beta/nameanti_presetevenly spaced_beta0.01__33a28c20 32.95 300000 {}
+22:14:44 START e3b_low_beta/nameanti_presetnear zero_beta0.005__9d53325d
+22:14:55 EXACT e3b_low_beta/nameanti_presetevenly spaced_beta0.02__c78a2ead 33.15 300000 {}
+22:14:55 START e3b_low_beta/nameanti_presetnear zero_beta0.01__f2990762
+22:14:56 EXACT e3b_low_beta/nameanti_presetnear one_beta0.005__732671b3 33.19 300000 {}
+22:14:56 START e3b_low_beta/nameanti_presetnear zero_beta0.02__371528fc
+22:15:12 EXACT e3b_low_beta/nameanti_presetnear one_beta0.01__e06b96ec 32.98 300000 {}
+22:15:12 START e3b_low_beta/nameneutral_matched_presetevenly spaced_beta0.005__6e314e87
+22:15:12 EXACT e3b_low_beta/nameanti_presetnear one_beta0.02__eb8281d1 32.86 300000 {}
+22:15:12 START e3b_low_beta/nameneutral_matched_presetevenly spaced_beta0.01__941c58ed
+22:15:17 EXACT e3b_low_beta/nameanti_presetnear zero_beta0.005__9d53325d 32.6 300000 {}
+22:15:17 START e3b_low_beta/nameneutral_matched_presetevenly spaced_beta0.02__3fcc72b3
+22:15:28 EXACT e3b_low_beta/nameanti_presetnear zero_beta0.01__f2990762 32.84 300000 {}
+22:15:28 START e3b_low_beta/nameneutral_matched_presetnear one_beta0.005__a7327548
+22:15:29 EXACT e3b_low_beta/nameanti_presetnear zero_beta0.02__371528fc 32.63 300000 {}
+22:15:29 START e3b_low_beta/nameneutral_matched_presetnear one_beta0.01__57e6e29c
+22:15:45 EXACT e3b_low_beta/nameneutral_matched_presetevenly spaced_beta0.005__6e314e87 33.08 300000 {}
+22:15:45 START e3b_low_beta/nameneutral_matched_presetnear one_beta0.02__94e94fae
+22:15:45 EXACT e3b_low_beta/nameneutral_matched_presetevenly spaced_beta0.01__941c58ed 33.01 300000 {}
+22:15:45 START e3b_low_beta/nameneutral_matched_presetnear zero_beta0.005__f55e8f12
+22:15:50 EXACT e3b_low_beta/nameneutral_matched_presetevenly spaced_beta0.02__3fcc72b3 32.85 300000 {}
+22:15:50 START e3b_low_beta/nameneutral_matched_presetnear zero_beta0.01__00b25331
+22:16:02 EXACT e3b_low_beta/nameneutral_matched_presetnear one_beta0.005__a7327548 33.58 300000 {}
+22:16:02 START e3b_low_beta/nameneutral_matched_presetnear zero_beta0.02__651bb6b7
+22:16:02 EXACT e3b_low_beta/nameneutral_matched_presetnear one_beta0.01__57e6e29c 33.37 300000 {}
+22:16:02 START e3b_low_beta/namesuccess_presetevenly spaced_beta0.005__badd15f2
+22:16:19 EXACT e3b_low_beta/nameneutral_matched_presetnear one_beta0.02__94e94fae 33.7 300000 {}
+22:16:19 START e3b_low_beta/namesuccess_presetevenly spaced_beta0.01__c58832be
+22:16:19 EXACT e3b_low_beta/nameneutral_matched_presetnear zero_beta0.005__f55e8f12 33.67 300000 {}
+22:16:19 START e3b_low_beta/namesuccess_presetevenly spaced_beta0.02__4ca856ea
+22:16:24 EXACT e3b_low_beta/nameneutral_matched_presetnear zero_beta0.01__00b25331 33.32 300000 {}
+22:16:24 START e3b_low_beta/namesuccess_presetnear one_beta0.005__f94a188d
+22:16:34 EXACT e3b_low_beta/nameneutral_matched_presetnear zero_beta0.02__651bb6b7 32.7 300000 {}
+22:16:34 START e3b_low_beta/namesuccess_presetnear one_beta0.01__b0391246
+22:16:35 EXACT e3b_low_beta/namesuccess_presetevenly spaced_beta0.005__badd15f2 32.41 300000 {}
+22:16:35 START e3b_low_beta/namesuccess_presetnear one_beta0.02__50ab6fe1
+22:16:52 EXACT e3b_low_beta/namesuccess_presetevenly spaced_beta0.02__4ca856ea 32.1 300000 {}
+22:16:52 START e3b_low_beta/namesuccess_presetnear zero_beta0.005__8364ba25
+22:16:52 EXACT e3b_low_beta/namesuccess_presetevenly spaced_beta0.01__c58832be 32.15 300000 {}
+22:16:52 START e3b_low_beta/namesuccess_presetnear zero_beta0.01__31549518
+22:16:56 EXACT e3b_low_beta/namesuccess_presetnear one_beta0.005__f94a188d 32.11 300000 {}
+22:16:56 START e3b_low_beta/namesuccess_presetnear zero_beta0.02__5bf029c9
+22:17:07 EXACT e3b_low_beta/namesuccess_presetnear one_beta0.01__b0391246 32.21 300000 {}
+22:17:07 START e4_ac/ac1_x_evenly_spaced_a0.1_b0.01__de72ec86
+22:17:07 EXACT e3b_low_beta/namesuccess_presetnear one_beta0.02__50ab6fe1 32.05 300000 {}
+22:17:07 START e4_ac/ac2_x_evenly_spaced_a0.1_b0.01__f2a1bfb0
+22:17:24 EXACT e3b_low_beta/namesuccess_presetnear zero_beta0.005__8364ba25 32.46 300000 {}
+22:17:24 START e4_ac/baseline_x_evenly_spaced_a0.1_b0.01__c58832be
+22:17:24 EXACT e3b_low_beta/namesuccess_presetnear zero_beta0.01__31549518 32.48 300000 {}
+22:17:24 START e4_ac/ratematched_evenly_spaced_a0.1_b0.05__70313a7f
+22:17:29 EXACT e3b_low_beta/namesuccess_presetnear zero_beta0.02__5bf029c9 32.46 300000 {}
+22:17:29 START e4_ac/ratematched_evenly_spaced_a0.1_b0.2__6d589bdd
+22:17:41 EXACT e4_ac/ac2_x_evenly_spaced_a0.1_b0.01__f2a1bfb0 33.55 300000 {}
+22:17:41 START e4_ac/ratematched_near_one_a0.1_b0.05__4b005b60
+22:17:41 EXACT e4_ac/ac1_x_evenly_spaced_a0.1_b0.01__de72ec86 33.75 300000 {}
+22:17:41 START e4_ac/ratematched_near_one_a0.1_b0.2__f311b77e
+22:17:57 EXACT e4_ac/ratematched_evenly_spaced_a0.1_b0.05__70313a7f 32.67 300000 {}
+22:17:57 START e4_ac/ratematched_near_zero_a0.1_b0.05__4fdbb3a8
+22:17:57 EXACT e4_ac/baseline_x_evenly_spaced_a0.1_b0.01__c58832be 32.78 300000 {}
+22:17:57 START e4_ac/ratematched_near_zero_a0.1_b0.2__1c845fe7
+22:18:01 EXACT e4_ac/ratematched_evenly_spaced_a0.1_b0.2__6d589bdd 32.4 300000 {}
+22:18:01 START e4_ac/ratematched_x_evenly_spaced_a0.1_b0.002__6bccdfab
+22:18:14 EXACT e4_ac/ratematched_near_one_a0.1_b0.05__4b005b60 32.67 300000 {}
+22:18:14 START e4_ac/ratematched_x_evenly_spaced_a0.1_b0.01__f91cd2af
+22:18:14 EXACT e4_ac/ratematched_near_one_a0.1_b0.2__f311b77e 32.67 300000 {}
+22:18:14 START e4_hu/base_evenly spaced_alpha0.1_beta0.05_theta0.9__f1b09f4d
+22:18:30 EXACT e4_ac/ratematched_near_zero_a0.1_b0.2__1c845fe7 32.14 300000 {}
+22:18:30 START e4_hu/base_evenly spaced_alpha0.1_beta0.2_theta0.9__345e1d36
+22:18:30 EXACT e4_ac/ratematched_near_zero_a0.1_b0.05__4fdbb3a8 32.4 300000 {}
+22:18:30 START e4_hu/base_evenly spaced_alpha0.1_beta0.4__e62b34d2
+22:18:34 EXACT e4_ac/ratematched_x_evenly_spaced_a0.1_b0.002__6bccdfab 32.32 300000 {}
+22:18:34 START e4_hu/base_near one_alpha0.1_beta0.05_theta0.9__a8b8449f
+22:18:46 EXACT e4_ac/ratematched_x_evenly_spaced_a0.1_b0.01__f91cd2af 32.35 300000 {}
+22:18:46 START e4_hu/base_near one_alpha0.1_beta0.2_theta0.9__b5bfb0a3
+22:18:47 EXACT e4_hu/base_evenly spaced_alpha0.1_beta0.05_theta0.9__f1b09f4d 32.59 300000 {}
+22:18:47 START e4_hu/base_near one_alpha0.1_beta0.4__412246f5
+22:19:02 EXACT e4_hu/base_evenly spaced_alpha0.1_beta0.2_theta0.9__345e1d36 32.43 300000 {}
+22:19:02 START e4_hu/base_near zero_alpha0.1_beta0.05_theta0.9__51b19d45
+22:19:03 EXACT e4_hu/base_evenly spaced_alpha0.1_beta0.4__e62b34d2 32.68 300000 {}
+22:19:03 START e4_hu/base_near zero_alpha0.1_beta0.2_theta0.9__1b74fc53
+22:19:07 EXACT e4_hu/base_near one_alpha0.1_beta0.05_theta0.9__a8b8449f 32.64 300000 {}
+22:19:07 START e4_hu/base_near zero_alpha0.1_beta0.4__7a1bfd5c
+22:19:20 EXACT e4_hu/base_near one_alpha0.1_beta0.2_theta0.9__b5bfb0a3 32.88 300000 {}
+22:19:20 START e4_hu/hu1_near one_alpha0.1__97533bbb
+22:19:20 EXACT e4_hu/base_near one_alpha0.1_beta0.4__412246f5 32.95 300000 {}
+22:19:20 START e4_hu/hu1_near zero_alpha0.1__21358eb6
+22:19:35 EXACT e4_hu/base_near zero_alpha0.1_beta0.05_theta0.9__51b19d45 32.6 300000 {}
+22:19:35 START e4_hu/hu2_evenly spaced_alpha0.1_beta0.05__08ee0bdc
+22:19:36 EXACT e4_hu/base_near zero_alpha0.1_beta0.2_theta0.9__1b74fc53 32.78 300000 {}
+22:19:36 START e4_hu/hu2_near one_alpha0.1_beta0.05__632cfc2c
+22:19:40 EXACT e4_hu/base_near zero_alpha0.1_beta0.4__7a1bfd5c 32.76 300000 {}
+22:19:40 START e4_hu/hu2_near one_alpha0.1_beta0.2__eae611d5
+22:19:53 EXACT e4_hu/hu1_near one_alpha0.1__97533bbb 33.23 300000 {}
+22:19:53 START e4_hu/hu2_near zero_alpha0.1_beta0.05__52eb370a
+22:19:53 EXACT e4_hu/hu1_near zero_alpha0.1__21358eb6 33.13 300000 {}
+22:19:53 START e4_hu/hu2_near zero_alpha0.1_beta0.2__49c7afdf
+22:20:11 EXACT e4_hu/hu2_evenly spaced_alpha0.1_beta0.05__08ee0bdc 35.83 300000 {}
+22:20:11 START e4_hu/hu2x_evenly spaced_alpha0.1_beta0.05__6e76c7a1
+22:20:12 EXACT e4_hu/hu2_near one_alpha0.1_beta0.05__632cfc2c 36.12 300000 {}
+22:20:12 START e4_hu/hu2x_evenly spaced_alpha0.1_beta0.2__04f47081
+22:20:16 EXACT e4_hu/hu2_near one_alpha0.1_beta0.2__eae611d5 36.01 300000 {}
+22:20:16 START e4_hu/hu2x_near one_alpha0.1_beta0.05__9c60565b
+22:20:30 EXACT e4_hu/hu2_near zero_alpha0.1_beta0.05__52eb370a 36.57 300000 {}
+22:20:30 START e4_hu/hu2x_near one_alpha0.1_beta0.2__07d34871
+22:20:30 EXACT e4_hu/hu2_near zero_alpha0.1_beta0.2__49c7afdf 36.89 300000 {}
+22:20:30 START e4_hu/hu2x_near zero_alpha0.1_beta0.05__d57ded84
+22:20:50 EXACT e4_hu/hu2x_evenly spaced_alpha0.1_beta0.05__6e76c7a1 37.95 300000 {}
+22:20:50 START e4_hu/hu2x_near zero_alpha0.1_beta0.2__61953f79
+22:20:50 EXACT e4_hu/hu2x_evenly spaced_alpha0.1_beta0.2__04f47081 37.8 300000 {}
+22:20:50 START e2a_pcl_calibration/a0.02_B4__8de12416
+22:20:53 EXACT e4_hu/hu2x_near one_alpha0.1_beta0.05__9c60565b 36.96 300000 {}
+22:20:53 START e2a_pcl_calibration/a0.05_B16__8a125f28
+22:21:03 EXACT e4_hu/hu2x_near one_alpha0.1_beta0.2__07d34871 32.98 300000 {}
+22:21:03 START e2a_pcl_calibration/a0.2_B64__c6b242f5
+22:21:04 EXACT e4_hu/hu2x_near zero_alpha0.1_beta0.05__d57ded84 32.98 300000 {}
+22:21:04 START e2d_sensitivity/th0.95_cal_B32__10901649
+22:21:06 EXACT e2a_pcl_calibration/a0.05_B16__8a125f28 12.86 213333 {}
+22:21:06 START e2d_sensitivity/th0.9_cal_B32__194679e3
+22:21:11 EXACT e2a_pcl_calibration/a0.2_B64__c6b242f5 8.08 213333 {}
+22:21:11 START e2d_calibration_fine/a0.05_B12__f21893f9
+22:21:13 EXACT e2d_sensitivity/th0.95_cal_B32__10901649 9.5 213333 {}
+22:21:13 START e2b_coupled_grid/a0.2_b0.01__a061184f
+22:21:16 EXACT e2d_sensitivity/th0.9_cal_B32__194679e3 9.67 213333 {}
+22:21:16 START e2b_coupled_grid/a0.2_b0.05__5e372cc4
+22:21:16 EXACT e4_hu/hu2x_near zero_alpha0.1_beta0.2__61953f79 26.59 300000 {}
+22:21:16 START e2b_coupled_grid/a0.2_b0.2__f4b738b8
+22:21:23 EXACT e2d_calibration_fine/a0.05_B12__f21893f9 11.14 160000 {}
+22:21:23 START e2b_coupled_grid/a0.2_b0.5__24a9eeee
+22:21:27 EXACT e2a_pcl_calibration/a0.02_B4__8de12416 36.1 266667 {}
+22:21:27 START e2b_coupled_grid/a0.2_b0.8__77f5d1fd
+22:21:27 EXACT e2b_coupled_grid/a0.2_b0.01__a061184f 13.62 150000 {}
+22:21:27 START e2b_coupled_grid/a0.2_b0__7dc66483
+22:21:31 EXACT e2b_coupled_grid/a0.2_b0.05__5e372cc4 14.77 150000 {}
+22:21:31 START e2d_small_beta/a0.2_b0.0005__4e431bdf
+22:21:31 EXACT e2b_coupled_grid/a0.2_b0.2__f4b738b8 14.81 150000 {}
+22:21:31 START e2d_small_beta/a0.2_b0.001__25e5beee
+22:21:39 EXACT e2b_coupled_grid/a0.2_b0.5__24a9eeee 16.36 150000 {}
+22:21:39 START e2d_small_beta/a0.2_b0.002__c2120e91
+22:21:44 EXACT e2b_coupled_grid/a0.2_b0.8__77f5d1fd 16.95 150000 {}
+22:21:44 START e2d_small_beta/a0.2_b0.005__4f95067a
+22:21:44 EXACT e2b_coupled_grid/a0.2_b0__7dc66483 17.03 150000 {}
+22:21:44 START e2d_calibration_fine/a0.05_B10__8029c178
+22:21:48 EXACT e2d_small_beta/a0.2_b0.0005__4e431bdf 16.12 150000 {}
+22:21:48 START e2a_pcl_calibration/a0.02_B2__ec826bca
+22:21:48 EXACT e2d_small_beta/a0.2_b0.001__25e5beee 16.18 150000 {}
+22:21:48 START e2c_t90_size_check/a0.2_B4__53257a90
+22:21:54 EXACT e2d_small_beta/a0.2_b0.002__c2120e91 14.14 150000 {}
+22:21:54 START e2a_pcl_calibration/a0.05_B8__a7b8df6e
+22:21:55 EXACT e2d_calibration_fine/a0.05_B10__8029c178 10.28 133333 {}
+22:21:55 START e2a_pcl_calibration/a0.1_B16__ce3e9bf7
+22:21:57 EXACT e2d_small_beta/a0.2_b0.005__4f95067a 12.68 150000 {}
+22:21:57 START e2a_pcl_calibration/a0.2_B32__fac81649
+22:21:57 EXACT e2c_t90_size_check/a0.2_B4__53257a90 9.02 133333 {}
+22:21:57 START e2d_sensitivity/th0.95_cal_B16__0c48a241
+22:22:00 EXACT e2a_pcl_calibration/a0.1_B16__ce3e9bf7 5.38 106667 {}
+22:22:00 START e2d_sensitivity/th0.9_cal_B16__7a2011ed
+22:22:01 EXACT e2a_pcl_calibration/a0.2_B32__fac81649 4.23 106667 {}
+22:22:01 START e2d_calibration_fine/a0.05_B6__8536c8cc
+22:22:01 EXACT e2a_pcl_calibration/a0.05_B8__a7b8df6e 7.49 106667 {}
+22:22:01 START e2d_calibration_fine/a0.1_B12__efb52923
+22:22:02 EXACT e2d_sensitivity/th0.95_cal_B16__0c48a241 5.11 106667 {}
+22:22:02 START e2d_sensitivity/th0.95_cal_B12__89038afb
+22:22:06 EXACT e2d_sensitivity/th0.9_cal_B16__7a2011ed 5.19 106667 {}
+22:22:06 START e2d_sensitivity/th0.9_cal_B12__5e4dd4bc
+22:22:06 EXACT e2d_calibration_fine/a0.1_B12__efb52923 4.4 80000 {}
+22:22:06 START e2d_sensitivity/N50_b0.001__2bb2bf64
+22:22:07 EXACT e2d_sensitivity/th0.95_cal_B12__89038afb 4.42 80000 {}
+22:22:07 START e2d_sensitivity/N50_b0.002__d6b34e46
+22:22:08 EXACT e2d_calibration_fine/a0.05_B6__8536c8cc 6.33 80000 {}
+22:22:08 START e2d_sensitivity/N50_b0.005__9468b539
+22:22:11 EXACT e2d_sensitivity/th0.9_cal_B12__5e4dd4bc 4.98 80000 {}
+22:22:11 START e2d_calibration_fine/a0.05_B5__55143a3f
+22:22:12 EXACT e2a_pcl_calibration/a0.02_B2__ec826bca 24.17 133333 {}
+22:22:12 START e2d_calibration_fine/a0.1_B10__53cd6963
+22:22:13 EXACT e2d_sensitivity/N50_b0.001__2bb2bf64 6.87 75000 {}
+22:22:13 START e2d_sensitivity/th0.95_cal_B10__208f6896
+22:22:14 EXACT e2d_sensitivity/N50_b0.002__d6b34e46 6.82 75000 {}
+22:22:14 START e2d_sensitivity/th0.9_cal_B10__29144dd5
+22:22:15 EXACT e2d_sensitivity/N50_b0.005__9468b539 6.76 75000 {}
+22:22:15 START e2a_pcl_calibration/a0.02_B1__4e6a8096
+22:22:16 EXACT e2d_calibration_fine/a0.1_B10__53cd6963 4.11 66667 {}
+22:22:16 START e2a_pcl_calibration/a0.05_B4__7c3f600d
+22:22:17 EXACT e2d_calibration_fine/a0.05_B5__55143a3f 6.0 66667 {}
+22:22:17 START e2a_pcl_calibration/a0.2_B16__25f7312b
+22:22:17 EXACT e2d_sensitivity/th0.95_cal_B10__208f6896 4.11 66667 {}
+22:22:17 START e2d_sensitivity/th0.95_cal_B8__477e675c
+22:22:18 EXACT e2d_sensitivity/th0.9_cal_B10__29144dd5 4.05 66667 {}
+22:22:18 START e2d_sensitivity/th0.9_cal_B8__2cf51aae
+22:22:20 EXACT e2a_pcl_calibration/a0.2_B16__25f7312b 2.77 53333 {}
+22:22:20 START e2d_calibration_fine/a0.05_B3__2313237a
+22:22:21 EXACT e2d_sensitivity/th0.95_cal_B8__477e675c 3.77 53333 {}
+22:22:21 START e2d_calibration_fine/a0.2_B12__126e2844
+22:22:22 EXACT e2a_pcl_calibration/a0.05_B4__7c3f600d 5.62 53333 {}
+22:22:22 START e2d_sensitivity/th0.95_cal_B6__0ed7e98c
+22:22:22 EXACT e2d_sensitivity/th0.9_cal_B8__2cf51aae 3.88 53333 {}
+22:22:22 START e2d_sensitivity/th0.9_cal_B6__948b1914
+22:22:24 EXACT e2d_calibration_fine/a0.2_B12__126e2844 2.4 40000 {}
+22:22:24 START e2d_calibration_fine/a0.2_B10__e59878e9
+22:22:26 EXACT e2d_calibration_fine/a0.05_B3__2313237a 5.38 40000 {}
+22:22:26 EXACT e2d_sensitivity/th0.95_cal_B6__0ed7e98c 3.38 40000 {}
+22:22:26 START e2d_sensitivity/th0.95_cal_B5__0ddeb5d9
+22:22:26 START e2d_sensitivity/th0.9_cal_B5__d0f7b276
+22:22:26 EXACT e2d_sensitivity/th0.9_cal_B6__948b1914 3.38 40000 {}
+22:22:26 START e2a_pcl_calibration/a0.05_B2__682b7193
+22:22:26 EXACT e2d_calibration_fine/a0.2_B10__e59878e9 2.23 33333 {}
+22:22:26 START e2a_pcl_calibration/a0.2_B8__fbf67f14
+22:22:28 EXACT e2a_pcl_calibration/a0.2_B8__fbf67f14 2.12 26667 {}
+22:22:28 START e2d_sensitivity/th0.95_cal_B4__6cf50411
+22:22:29 EXACT e2d_sensitivity/th0.95_cal_B5__0ddeb5d9 3.49 33333 {}
+22:22:29 START e2d_sensitivity/th0.9_cal_B4__bc8b99c0
+22:22:29 EXACT e2d_sensitivity/th0.9_cal_B5__d0f7b276 3.52 33333 {}
+22:22:29 START e2d_calibration_fine/a0.1_B3__bde513d2
+22:22:31 EXACT e2a_pcl_calibration/a0.05_B2__682b7193 5.45 26667 {}
+22:22:31 START e2d_calibration_fine/a0.2_B6__0fd84970
+22:22:32 EXACT e2d_sensitivity/th0.95_cal_B4__6cf50411 3.33 26667 {}
+22:22:32 START e2d_sensitivity/th0.95_cal_B3__ff19bf39
+22:22:32 EXACT e2d_calibration_fine/a0.1_B3__bde513d2 3.04 20000 {}
+22:22:32 START e2d_sensitivity/th0.9_cal_B3__fe052d32
+22:22:33 EXACT e2d_sensitivity/th0.9_cal_B4__bc8b99c0 3.32 26667 {}
+22:22:33 START e2d_calibration_fine/a0.2_B5__4217f90c
+22:22:33 EXACT e2d_calibration_fine/a0.2_B6__0fd84970 2.02 20000 {}
+22:22:33 START e2a_pcl_calibration/a0.05_B1__f1324439
+22:22:34 EXACT e2a_pcl_calibration/a0.02_B1__4e6a8096 19.67 66667 {}
+22:22:34 START e2a_pcl_calibration/a0.1_B2__5ae16212
+22:22:35 EXACT e2d_calibration_fine/a0.2_B5__4217f90c 1.89 16667 {}
+22:22:35 START e2a_pcl_calibration/a0.2_B4__d44449bc
+22:22:35 EXACT e2d_sensitivity/th0.95_cal_B3__ff19bf39 3.12 20000 {}
+22:22:35 START e2d_sensitivity/th0.95_cal_B2__b2433d9e
+22:22:36 EXACT e2d_sensitivity/th0.9_cal_B3__fe052d32 3.07 20000 {}
+22:22:36 START e2d_sensitivity/th0.9_cal_B2__d5599319
+22:22:37 EXACT e2a_pcl_calibration/a0.2_B4__d44449bc 1.67 13333 {}
+22:22:37 START e2d_calibration_fine/a0.2_B3__b79a2d0c
+22:22:37 EXACT e2a_pcl_calibration/a0.1_B2__5ae16212 2.76 13333 {}
+22:22:37 START e2a_pcl_calibration/a0.2_B2__9738f16f
+22:22:38 EXACT e2a_pcl_calibration/a0.05_B1__f1324439 4.33 13333 {}
+22:22:38 START e2d_sensitivity/th0.95_cal_B1__56eb6866
+22:22:38 EXACT e2d_sensitivity/th0.95_cal_B2__b2433d9e 2.8 13333 {}
+22:22:38 START e2d_sensitivity/th0.9_cal_B1__5d4801f0
+22:22:38 EXACT e2d_calibration_fine/a0.2_B3__b79a2d0c 1.61 10000 {}
+22:22:38 START e2a_pcl_calibration/a0.2_B1__1d57939e
+22:22:39 EXACT e2d_sensitivity/th0.9_cal_B2__d5599319 2.85 13333 {}
+22:22:39 EXACT e2a_pcl_calibration/a0.2_B2__9738f16f 1.53 6667 {}
+22:22:39 EXACT e2a_pcl_calibration/a0.2_B1__1d57939e 1.04 3333 {}
+22:22:40 EXACT e2d_sensitivity/th0.95_cal_B1__56eb6866 1.88 6667 {}
+22:22:40 EXACT e2d_sensitivity/th0.9_cal_B1__5d4801f0 1.79 6667 {}
+22:22:40 FINISHED 287 287
