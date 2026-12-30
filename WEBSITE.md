@@ -18,6 +18,27 @@ Trên máy Windows đã cài PyTorch, nhấp đúp **Mo-HiveMind.cmd** trong th�
 4. Kéo đến lượt 1.500. Với mặc định 60 ong và hạt giống 0, cả 60 ong của đàn A chọn đúng theo ngưỡng quyết định, trong khi đàn B có 25 ong chọn đúng và 35 ong khóa sai.
 5. Để so với báo cáo, mở **Đối chiếu kết quả**. Kéo thanh dưới Hình 5.4 để xem trung bình 200 lần chạy. Bấm tên cấu hình trong bảng để đọc từng chỉ số gốc và kết quả chạy lại.
 
+## Chạy lại ba ví dụ trong mục 5.8
+
+Từ thư mục gốc, chạy `python web.py`. Giữ máy chủ mở rồi dùng cửa sổ dòng lệnh thứ hai tại cùng thư mục để chạy các lệnh sau. Chỉ cần cài Playwright và Firefox một lần.
+
+```sh
+python -m pip install playwright
+python -m playwright install firefox
+python scripts/capture_app.py
+python scripts/check_cases.py
+```
+
+Nếu máy chủ dùng cổng khác 8766, thêm `--url` và địa chỉ máy chủ vào lệnh chụp. Chương trình dùng Firefox để bấm các nút trên giao diện cục bộ, lưu ảnh trong `replay/figures/app/` và tải các tệp CSV cùng cấu hình JSON vào `replay/evidence/cases/`. Mỗi lần chạy sẽ thay các tệp cùng tên. Có thể chọn thư mục mới bằng `--output` rồi truyền đường dẫn tới thư mục chứa CSV qua `--cases` khi kiểm tra.
+
+| Trường hợp | Số ong | Hai phương pháp | Lượt đầu vượt 90% |
+|---|---:|---|---|
+| A | 60 | CL lai 5% và CL thuần | 514 và chưa đạt |
+| B | 200 | CL lai và Fermi ở mức 0,2% | Chưa đạt và 1 313 |
+| C | 200 | CL lai và Fermi ở mức 20% | 617 và 248 |
+
+Mỗi đàn chạy 1 500 lượt với hạt giống 0 và 10 khóm hoa. Ở B và C, Fermi cùng dùng η = 0,1 và s = 30 để chỉ thay đổi mức học theo bạn. Lệnh cuối chạy lại sáu chuỗi bằng Python và kiểm tra 9 006 dòng, kể cả trạng thái ban đầu. Ba ví dụ này được lưu riêng với 358 dòng thí nghiệm đã đối chiếu.
+
 ## Khi muốn thay đổi thí nghiệm
 
 Chọn thuật toán, nhập tham số rồi bấm **Áp dụng cấu hình**. Phần **Tham số nâng cao** có hạt giống, số lượt và các tham số riêng của từng cách học. Phím cách phát hoặc dừng. Hai phím mũi tên chuyển từng lượt khi con trỏ ở ngoài các ô nhập và nút điều khiển.
